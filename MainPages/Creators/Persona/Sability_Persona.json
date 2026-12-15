@@ -29,6 +29,10 @@
                 "$type": "OpenExpandedAppearanceViewComponent"
               },
               {
+                "type": "dispPreviewPieceComp",
+                "$type": "DisplayPreviewedPieceOfferComponent"
+              },
+              {
                 "linksToInfo": {
                   "linksTo": "MultiItemPage_DressingRoomCoinScreen",
                   "linkType": "pageId",
@@ -1040,10 +1044,6 @@
                 },
                 "type": "itemListComp",
                 "$type": "ItemListComponent"
-              },
-              {
-                "type": "dispPreviewPieceComp",
-                "$type": "DisplayPreviewedPieceOfferComponent"
               }
             ]
           },

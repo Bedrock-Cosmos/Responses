@@ -30,6 +30,10 @@
                 "$type": "OpenExpandedAppearanceViewComponent"
               },
               {
+                "type": "dispPreviewPieceComp",
+                "$type": "DisplayPreviewedPieceOfferComponent"
+              },
+              {
                 "linksToInfo": {
                   "linksTo": "MultiItemPage_DressingRoomCoinScreen",
                   "linkType": "pageId",
@@ -1529,10 +1533,6 @@
                 },
                 "type": "itemListComp",
                 "$type": "ItemListComponent"
-              },
-              {
-                "type": "dispPreviewPieceComp",
-                "$type": "DisplayPreviewedPieceOfferComponent"
               },
               {
                 "type": "personaDefaultButtonComp",
@@ -4262,10 +4262,6 @@
                 },
                 "type": "itemListComp",
                 "$type": "ItemListComponent"
-              },
-              {
-                "type": "dispPreviewPieceComp",
-                "$type": "DisplayPreviewedPieceOfferComponent"
               }
             ]
           },
@@ -5743,10 +5739,6 @@
                 },
                 "type": "itemListComp",
                 "$type": "ItemListComponent"
-              },
-              {
-                "type": "dispPreviewPieceComp",
-                "$type": "DisplayPreviewedPieceOfferComponent"
               }
             ]
           },
@@ -6196,10 +6188,6 @@
                 },
                 "type": "itemListComp",
                 "$type": "ItemListComponent"
-              },
-              {
-                "type": "dispPreviewPieceComp",
-                "$type": "DisplayPreviewedPieceOfferComponent"
               }
             ]
           },
@@ -9594,10 +9582,6 @@
                 },
                 "type": "itemListComp",
                 "$type": "ItemListComponent"
-              },
-              {
-                "type": "dispPreviewPieceComp",
-                "$type": "DisplayPreviewedPieceOfferComponent"
               }
             ]
           },
@@ -10077,10 +10061,6 @@
                 },
                 "type": "itemListComp",
                 "$type": "ItemListComponent"
-              },
-              {
-                "type": "dispPreviewPieceComp",
-                "$type": "DisplayPreviewedPieceOfferComponent"
               }
             ]
           },
@@ -11942,7 +11922,7 @@
                     "id": "378ea401-3dc4-43a6-878f-bd6f7d7745d2",
                     "contentType": "PersonaDurable",
                     "title": "Bride Sackgirl's Cape",
-                    "creatorName": "LittleBigPlanet\u2122 Mash-up",
+                    "creatorName": "LittleBigPlanet™ Mash-up",
                     "thumbnail": {
                       "tag": "Thumbnail",
                       "type": "Thumbnail",
@@ -11988,7 +11968,7 @@
                     "id": "398dad88-b181-4a5f-b3d4-9cced549eaa5",
                     "contentType": "PersonaDurable",
                     "title": "Dragon Sackboy's Cape",
-                    "creatorName": "LittleBigPlanet\u2122 Mash-up",
+                    "creatorName": "LittleBigPlanet™ Mash-up",
                     "thumbnail": {
                       "tag": "Thumbnail",
                       "type": "Thumbnail",
@@ -12034,7 +12014,7 @@
                     "id": "34213a3e-5747-4d86-a8cd-bb131dbc0bf6",
                     "contentType": "PersonaDurable",
                     "title": "Fairy Sackgirl's Cape",
-                    "creatorName": "LittleBigPlanet\u2122 Mash-up",
+                    "creatorName": "LittleBigPlanet™ Mash-up",
                     "thumbnail": {
                       "tag": "Thumbnail",
                       "type": "Thumbnail",
@@ -12080,7 +12060,7 @@
                     "id": "87f6a791-179c-4849-aeab-fb8b370ce203",
                     "contentType": "PersonaDurable",
                     "title": "Pinky Buflooms's Cape",
-                    "creatorName": "LittleBigPlanet\u2122 Mash-up",
+                    "creatorName": "LittleBigPlanet™ Mash-up",
                     "thumbnail": {
                       "tag": "Thumbnail",
                       "type": "Thumbnail",
@@ -12126,7 +12106,7 @@
                     "id": "11e6b451-9601-4580-9c59-840def60f762",
                     "contentType": "PersonaDurable",
                     "title": "The Newton's Cape",
-                    "creatorName": "LittleBigPlanet\u2122 Mash-up",
+                    "creatorName": "LittleBigPlanet™ Mash-up",
                     "thumbnail": {
                       "tag": "Thumbnail",
                       "type": "Thumbnail",
@@ -13919,7 +13899,7 @@
                   {
                     "id": "2f4020a5-027f-4680-838c-0439bcecee90",
                     "contentType": "PersonaDurable",
-                    "title": "Senator Padm\u00e9 Amidala's Cape",
+                    "title": "Senator Padmé Amidala's Cape",
                     "creatorName": "Star Wars Prequel Skin Pack",
                     "thumbnail": {
                       "tag": "Thumbnail",
@@ -14156,10 +14136,6 @@
                 },
                 "type": "itemListComp",
                 "$type": "ItemListComponent"
-              },
-              {
-                "type": "dispPreviewPieceComp",
-                "$type": "DisplayPreviewedPieceOfferComponent"
               }
             ]
           },

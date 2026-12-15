@@ -30,6 +30,10 @@
                 "$type": "OpenExpandedAppearanceViewComponent"
               },
               {
+                "type": "dispPreviewPieceComp",
+                "$type": "DisplayPreviewedPieceOfferComponent"
+              },
+              {
                 "linksToInfo": {
                   "linksTo": "MultiItemPage_DressingRoomCoinScreen",
                   "linkType": "pageId",
@@ -793,10 +797,6 @@
                 "totalItems": 10,
                 "type": "pagedItemListComp",
                 "$type": "PagedItemListComponent"
-              },
-              {
-                "type": "dispPreviewPieceComp",
-                "$type": "DisplayPreviewedPieceOfferComponent"
               }
             ],
             "telemetryId": "Creeper Crunch Cereal Items"
@@ -1068,10 +1068,6 @@
                 "totalItems": 3,
                 "type": "pagedItemListComp",
                 "$type": "PagedItemListComponent"
-              },
-              {
-                "type": "dispPreviewPieceComp",
-                "$type": "DisplayPreviewedPieceOfferComponent"
               }
             ],
             "telemetryId": "Creeper Crunch Cereal Items"
@@ -1343,10 +1339,6 @@
                 "totalItems": 3,
                 "type": "pagedItemListComp",
                 "$type": "PagedItemListComponent"
-              },
-              {
-                "type": "dispPreviewPieceComp",
-                "$type": "DisplayPreviewedPieceOfferComponent"
               }
             ],
             "telemetryId": "Creeper Crunch Cereal Items"
@@ -1619,10 +1611,6 @@
                 "totalItems": 3,
                 "type": "pagedItemListComp",
                 "$type": "PagedItemListComponent"
-              },
-              {
-                "type": "dispPreviewPieceComp",
-                "$type": "DisplayPreviewedPieceOfferComponent"
               }
             ],
             "telemetryId": "Creeper Crunch Cereal Items"
@@ -1894,10 +1882,6 @@
                 "totalItems": 3,
                 "type": "pagedItemListComp",
                 "$type": "PagedItemListComponent"
-              },
-              {
-                "type": "dispPreviewPieceComp",
-                "$type": "DisplayPreviewedPieceOfferComponent"
               }
             ],
             "telemetryId": "Creeper Crunch Cereal Items"

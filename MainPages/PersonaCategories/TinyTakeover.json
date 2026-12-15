@@ -30,6 +30,10 @@
                 "$type": "OpenExpandedAppearanceViewComponent"
               },
               {
+                "type": "dispPreviewPieceComp",
+                "$type": "DisplayPreviewedPieceOfferComponent"
+              },
+              {
                 "linksToInfo": {
                   "linksTo": "MultiItemPage_DressingRoomCoinScreen",
                   "linkType": "pageId",
@@ -393,10 +397,6 @@
                 "totalItems": 4,
                 "type": "pagedItemListComp",
                 "$type": "PagedItemListComponent"
-              },
-              {
-                "type": "dispPreviewPieceComp",
-                "$type": "DisplayPreviewedPieceOfferComponent"
               }
             ],
             "telemetryId": "Tiny Takeover Items"
