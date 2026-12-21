@@ -159,7 +159,7 @@
                     "navigateInPlace": false
                   },
                   "statistics": {
-                    "skins": 85,
+                    "skins": 98,
                     "worlds": 0,
                     "textures": 0,
                     "behaviors": 0,
@@ -366,6 +366,60 @@
                       "replacements": []
                     },
                     "rows": [
+                      {
+                        "controlId": "TextRow",
+                        "components": [
+                          {
+                            "text": {
+                              "value": "1.4.0",
+                              "style": {
+                                "highlightColor": [],
+                                "alignment": "Left",
+                                "textColor": [1.0, 1.0, 1.0],
+                                "font": "default",
+                                "showBackground": false,
+                                "showOutline": false,
+                                "indent": 0.0,
+                                "buttonWidth": 0.0,
+                                "color": [],
+                                "offerControlIdType": "None",
+                                "outlineColor": []
+                              },
+                              "replacements": []
+                            },
+                            "type": "textComponent",
+                            "$type": "TextComponent"
+                          }
+                        ],
+                        "telemetryId": ""
+                      },
+                      {
+                        "controlId": "TextRow",
+                        "components": [
+                          {
+                            "text": {
+                              "value": "- Added Papyrus (Bedrock Cosmos Exclusive Skin)\n- Added Pink\n- Added Gomez\n- Added Buddy\n- Added Palecat\n- Added Aubrey\n- Added Hero\n- Added Kel\n- Added Mari\n- Added Tails\n- Added Baby Plum\n\n",
+                              "style": {
+                                "highlightColor": [],
+                                "alignment": "Left",
+                                "textColor": [1.0, 1.0, 1.0],
+                                "font": "SmoothWithEmoticons",
+                                "showBackground": false,
+                                "showOutline": false,
+                                "indent": 0.0,
+                                "buttonWidth": 0.0,
+                                "color": [],
+                                "offerControlIdType": "None",
+                                "outlineColor": []
+                              },
+                              "replacements": []
+                            },
+                            "type": "textComponent",
+                            "$type": "TextComponent"
+                          }
+                        ],
+                        "telemetryId": ""
+                      },
                       {
                         "controlId": "TextRow",
                         "components": [

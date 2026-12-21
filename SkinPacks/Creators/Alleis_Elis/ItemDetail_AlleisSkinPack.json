@@ -159,7 +159,7 @@
                     "navigateInPlace": false
                   },
                   "statistics": {
-                    "skins": 190,
+                    "skins": 202,
                     "worlds": 0,
                     "textures": 0,
                     "behaviors": 0,
@@ -246,11 +246,64 @@
                             "$type": "HeaderComponent"
                           },
                           {
-                            "description": "Customize your character with over 150 skins from various franchises, like Super Mario, Super Smash Bros., Minecraft Legends, and more!\n\nSkins with YELLOW names work on some featured servers, like The Hive.\nOther skins use fully-custom models and likely will not work on featured servers.",
+                            "description": "Customize your character with over 200 skins from various franchises, like Super Mario, Super Smash Bros., Minecraft Legends, and more!\n\nSkins with YELLOW names work on some featured servers, like The Hive.\nOther skins use fully-custom models and likely will not work on featured servers.",
                             "type": "itemDescriptionComp",
                             "$type": "ItemDescriptionComponent"
                           }
                         ]
+                      },
+                      {
+                        "controlId": "ImageGallery",
+                        "components": [
+                          {
+                            "images": [
+                              {
+                                "type": "Unknown",
+                                "url": "https://bedrock-cosmos.app/thumbnails/AlleisSkinPack_gallery1.jpg",
+                                "urlWithResolution": "https://bedrock-cosmos.app/thumbnails/AlleisSkinPack_gallery1.jpg?width=800&height=450"
+                              },
+                              {
+                                "type": "Unknown",
+                                "url": "https://bedrock-cosmos.app/thumbnails/AlleisSkinPack_gallery2.jpg",
+                                "urlWithResolution": "https://bedrock-cosmos.app/thumbnails/AlleisSkinPack_gallery2.jpg?width=800&height=450"
+                              },
+                              {
+                                "type": "Unknown",
+                                "url": "https://bedrock-cosmos.app/thumbnails/AlleisSkinPack_gallery3.jpg",
+                                "urlWithResolution": "https://bedrock-cosmos.app/thumbnails/AlleisSkinPack_gallery3.jpg?width=800&height=450"
+                              }
+                            ],
+                            "type": "imageGalleryComp",
+                            "$type": "ImageGalleryComponent"
+                          },
+                          {
+                            "headerText": "Take a tour!",
+                            "text": {
+                              "value": "Take a tour!",
+                              "style": {
+                    "highlightColor": [],
+                                "alignment": "Left",
+                                "textColor": [
+                                  1.0,
+                                  1.0,
+                                  1.0
+                                ],
+                                "font": "default",
+                                "showBackground": false,
+                                "showOutline": false,
+                                "indent": 0.0,
+                                "buttonWidth": 0.0,
+                                "color": [],
+                                "offerControlIdType": "None",
+                                "outlineColor": []
+                              },
+                              "replacements": []
+                            },
+                            "type": "headerComp",
+                            "$type": "HeaderComponent"
+                          }
+                        ],
+                        "telemetryId": "Take a tour!"
                       },
                       {
                         "controlId": "SkinPreview",
@@ -313,6 +366,114 @@
                       "replacements": []
                     },
                     "rows": [
+                      {
+                        "controlId": "TextRow",
+                        "components": [
+                          {
+                            "text": {
+                              "value": "1.4.1",
+                              "style": {
+                                "highlightColor": [],
+                                "alignment": "Left",
+                                "textColor": [1.0, 1.0, 1.0],
+                                "font": "default",
+                                "showBackground": false,
+                                "showOutline": false,
+                                "indent": 0.0,
+                                "buttonWidth": 0.0,
+                                "color": [],
+                                "offerControlIdType": "None",
+                                "outlineColor": []
+                              },
+                              "replacements": []
+                            },
+                            "type": "textComponent",
+                            "$type": "TextComponent"
+                          }
+                        ],
+                        "telemetryId": ""
+                      },
+                      {
+                        "controlId": "TextRow",
+                        "components": [
+                          {
+                            "text": {
+                              "value": "- Added 6 New Skins from Notoriously Bad Games in Japan\n- Added French and Spanish Skin Pack Name Translations\n- Fixed Boy (Secret of Evermore)\n- Fixed Luigi (Super Mario 64 DS)\n\n",
+                              "style": {
+                                "highlightColor": [],
+                                "alignment": "Left",
+                                "textColor": [1.0, 1.0, 1.0],
+                                "font": "SmoothWithEmoticons",
+                                "showBackground": false,
+                                "showOutline": false,
+                                "indent": 0.0,
+                                "buttonWidth": 0.0,
+                                "color": [],
+                                "offerControlIdType": "None",
+                                "outlineColor": []
+                              },
+                              "replacements": []
+                            },
+                            "type": "textComponent",
+                            "$type": "TextComponent"
+                          }
+                        ],
+                        "telemetryId": ""
+                      },
+                      {
+                        "controlId": "TextRow",
+                        "components": [
+                          {
+                            "text": {
+                              "value": "1.4.0",
+                              "style": {
+                                "highlightColor": [],
+                                "alignment": "Left",
+                                "textColor": [1.0, 1.0, 1.0],
+                                "font": "default",
+                                "showBackground": false,
+                                "showOutline": false,
+                                "indent": 0.0,
+                                "buttonWidth": 0.0,
+                                "color": [],
+                                "offerControlIdType": "None",
+                                "outlineColor": []
+                              },
+                              "replacements": []
+                            },
+                            "type": "textComponent",
+                            "$type": "TextComponent"
+                          }
+                        ],
+                        "telemetryId": ""
+                      },
+                      {
+                        "controlId": "TextRow",
+                        "components": [
+                          {
+                            "text": {
+                              "value": "- Added Marianne\n- Added Giriko\n- Added The Frozen Girl\n- Added Bandana Waddle Dee\n- Added Paper Toadette\n- Added Luigi (Super Mario 64 DS)\n\n",
+                              "style": {
+                                "highlightColor": [],
+                                "alignment": "Left",
+                                "textColor": [1.0, 1.0, 1.0],
+                                "font": "SmoothWithEmoticons",
+                                "showBackground": false,
+                                "showOutline": false,
+                                "indent": 0.0,
+                                "buttonWidth": 0.0,
+                                "color": [],
+                                "offerControlIdType": "None",
+                                "outlineColor": []
+                              },
+                              "replacements": []
+                            },
+                            "type": "textComponent",
+                            "$type": "TextComponent"
+                          }
+                        ],
+                        "telemetryId": ""
+                      },
                       {
                         "controlId": "TextRow",
                         "components": [
