@@ -1,0 +1,222 @@
+{
+  "result": {
+    "id": "297ef7fb-debf-40a5-aea7-4e7acf141c59",
+    "pageId": "MultiItemPage_PersonaSkinSelector%7cSkinPack_297ef7fb-debf-40a5-aea7-4e7acf141c59",
+    "addToRecentlyViewed": false,
+    "pageName": "Home L1_MultiItemPage_PersonaSkinSelector%7cSkinPack_297ef7fb-debf-40a5-aea7-4e7acf141c59",
+    "pageRefresh": false,
+    "sidebarLayoutType": "Persona",
+    "layout": [
+      {
+        "sectionName": "rows",
+        "rows": [
+          {
+            "controlId": "Layout",
+            "components": [
+              {
+                "type": "skinPackOfferInteractionComp",
+                "$type": "SkinPackOfferInteractionComponent"
+              },
+              {
+                "type": "appearanceInteractionComp",
+                "$type": "AppearanceInteractionComponent"
+              },
+              {
+                "type": "openColorPickerComp",
+                "$type": "OpenColorPickerComponent"
+              },
+              {
+                "type": "openExpandedAppearanceViewComp",
+                "$type": "OpenExpandedAppearanceViewComponent"
+              },
+              {
+                "linksToInfo": {
+                  "linksTo": "MultiItemPage_DressingRoomCoinScreen",
+                  "linkType": "pageId",
+                  "displayType": "store_layout.skin_selector_screen",
+                  "screenTitle": {
+                    "value": "dr.header.minecoin.screen",
+                    "style": {
+                      "highlightColor": [],
+                      "alignment": "Left",
+                      "textColor": [],
+                      "font": "MinecraftTen",
+                      "showBackground": false,
+                      "showOutline": false,
+                      "indent": 0.0,
+                      "buttonWidth": 0.0,
+                      "color": [],
+                      "offerControlIdType": "None"
+                    },
+                    "replacements": []
+                  },
+                  "navigateInPlace": false
+                },
+                "isVisible": true,
+                "type": "topBarMinecoinComp",
+                "$type": "TopBarMinecoinComponent"
+              },
+              {
+                "linksToInfo": {
+                  "linksTo": "MultiItemPage_Inventory",
+                  "linkType": "pageId",
+                  "displayType": "store_layout.store_data_driven_screen",
+                  "screenTitle": {
+                    "value": "store.myLibrary",
+                    "style": {
+                      "highlightColor": [],
+                      "alignment": "Left",
+                      "textColor": [],
+                      "font": "MinecraftTen",
+                      "showBackground": false,
+                      "showOutline": false,
+                      "indent": 0.0,
+                      "buttonWidth": 0.0,
+                      "color": [],
+                      "offerControlIdType": "None"
+                    },
+                    "replacements": []
+                  },
+                  "navigateInPlace": false
+                },
+                "isVisible": true,
+                "topBarIcon": {
+                  "type": "SidebarNavIcon",
+                  "localPath": "textures/ui/sidebar_icons/my_content_large"
+                },
+                "inventoryTitle": {
+                  "value": "store.myLibrary",
+                  "style": {
+                    "highlightColor": [],
+                    "alignment": "Left",
+                    "textColor": [],
+                    "font": "SmoothWithEmoticons",
+                    "showBackground": false,
+                    "showOutline": false,
+                    "indent": 0.0,
+                    "buttonWidth": 0.0,
+                    "color": [],
+                    "offerControlIdType": "None"
+                  },
+                  "replacements": []
+                },
+                "type": "topBarInventoryComp",
+                "$type": "TopBarInventoryComponent"
+              },
+              {
+                "linksToInfo": {
+                  "linksTo": "Search_DressingRoomClassicSkinsSearchHome",
+                  "linkType": "pageId",
+                  "displayType": "store_layout.store_data_driven_screen",
+                  "screenTitle": {
+                    "value": "dr.header.search.home",
+                    "style": {
+                      "highlightColor": [],
+                      "alignment": "Left",
+                      "textColor": [],
+                      "font": "MinecraftTen",
+                      "showBackground": false,
+                      "showOutline": false,
+                      "indent": 0.0,
+                      "buttonWidth": 0.0,
+                      "color": [],
+                      "offerControlIdType": "None"
+                    },
+                    "replacements": []
+                  },
+                  "navigateInPlace": false
+                },
+                "isVisible": true,
+                "type": "topBarSearchComp",
+                "$type": "TopBarSearchComponent"
+              }
+            ]
+          },
+          {
+            "controlId": "ExpandedSkinPackGrid",
+            "components": [
+              {
+                "type": "expandedSkinPackComp",
+                "$type": "ExpandedSkinPackComponent"
+              },
+              {
+                "items": [
+                  {
+                    "id": "297ef7fb-debf-40a5-aea7-4e7acf141c59",
+                    "contentType": "MarketplaceDurableCatalog_V1.2",
+                    "title": "Skin Pack 3 - Classic",
+                    "creatorName": "Minecraft",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://xforgeassets002.xboxlive.com/pf-title-b63a0803d3653643-ee7b/14dc48c8-70c6-41c9-ab2a-b748adcda4a7/Minecraft_SkinPack2_Thumbnail_0.jpg",
+                      "urlWithResolution": "https://xforgeassets002.xboxlive.com:443/pf-title-b63a0803d3653643-ee7b/14dc48c8-70c6-41c9-ab2a-b748adcda4a7/Minecraft_SkinPack2_Thumbnail_0.jpg?width=800&height=450"
+                    },
+                    "linksToInfo": {
+                      "linksTo": "MultiItemPage_PersonaSkinSelector%7cSkinPack_297ef7fb-debf-40a5-aea7-4e7acf141c59",
+                      "linkType": "pageId",
+                      "displayType": "store_layout.skin_selector_screen",
+                      "screenTitle": {
+                        "value": "dr.header.classic_skins",
+                        "replacements": []
+                      },
+                      "navigateInPlace": false
+                    },
+                    "statistics": {
+                      "skins": 44,
+                      "worlds": 0,
+                      "textures": 0,
+                      "behaviors": 0,
+                      "addOns": 0
+                    },
+                    "ownership": "Purchased",
+                    "packType": "SkinPack",
+                    "packIdentity": [
+                      {
+                        "type": "skinpack",
+                        "uuid": "5371bde5-04bb-4195-8305-67dd24194f7b",
+                        "version": "3.20.2026"
+                      }
+                    ],
+                    "startDate": "2018-08-28T17:00:00Z",
+                    "namedLinksToInfoMap": {
+                      "dr.expanded_skins": {
+                        "linksTo": "MultiItemPage_PersonaSkinSelector%7cSkinPack_297ef7fb-debf-40a5-aea7-4e7acf141c59",
+                        "linkType": "pageId",
+                        "displayType": "store_layout.skin_selector_screen",
+                        "navigateInPlace": false
+                      },
+                      "dr.see_in_store": {
+                        "linksTo": "ItemDetail_297ef7fb-debf-40a5-aea7-4e7acf141c59",
+                        "linkType": "pageId",
+                        "displayType": "store_layout.store_data_driven_screen",
+                        "navigateInPlace": false
+                      }
+                    }
+                  }
+                ],
+                "totalItems": 1,
+                "linksToInfo": {
+                  "linksTo": "MultiItemPage_PersonaSkinSelector%7cSkinPack_297ef7fb-debf-40a5-aea7-4e7acf141c59",
+                  "linkType": "pageId",
+                  "displayType": "store_layout.skin_selector_screen",
+                  "screenTitle": {
+                    "value": "dr.header.classic_skins",
+                    "replacements": []
+                  },
+                  "navigateInPlace": false
+                },
+                "type": "itemListComp",
+                "$type": "ItemListComponent"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "sectionName": "navigation",
+        "rows": []
+      }
+    ]
+  }
+}
