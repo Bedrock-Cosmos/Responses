@@ -1,0 +1,30 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "Item": {
+      "Id": "dcd17a5c-1cde-463f-8896-1184b093f924",
+      "Contents": [
+        {
+          "Id": "a585057e-9596-4b52-ba69-0cfec01b7e9d",
+          "Url": "https://capes.bedrock-cosmos.app/zips/BedrockCosmosCapes/Christmas2026Cape.zip",
+          "MaxClientVersion": "65535.65535.65535",
+          "MinClientVersion": "1.16.0",
+          "Type": "personabinary"
+        }
+      ],
+      "DisplayProperties": {
+        "creatorName": "Bedrock Cosmos",
+        "originalCreatorId": "9926cc22-2eb0-4bd4-a39d-76c8082a1c58",
+        "purchasable": true,
+        "packIdentity": [
+          {
+            "type": "persona_piece",
+            "uuid": "8bb70e93-cc3b-4ff9-9c27-757c02df2e42",
+            "version": "1.0.0"
+          }
+        ]
+      }
+    }
+  }
+}
