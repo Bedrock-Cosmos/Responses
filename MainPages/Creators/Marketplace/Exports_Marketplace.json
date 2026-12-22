@@ -171,7 +171,7 @@
                   {
                     "id": "ba9c9dde-3a53-40f3-9db1-5970ec2bd929",
                     "contentType": "MarketplaceDurableCatalog_V1.2",
-                    "title": "Christmas Skins 1",
+                    "title": "Christmas Cosmetics 1",
                     "creatorName": "Exports",
                     "thumbnail": {
                       "tag": "Thumbnail",
@@ -193,7 +193,7 @@
                       "linkType": "pageId",
                       "displayType": "store_layout.store_data_driven_screen",
                       "screenTitle": {
-                        "value": "Christmas Skins 1",
+                        "value": "Christmas Cosmetics 1",
                         "replacements": []
                       },
                       "navigateInPlace": false
