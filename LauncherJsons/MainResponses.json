@@ -687,6 +687,18 @@
     "response": "SkinPacks\\Creators\\BionicBen\\Viewer_ProjectStarSkinPack.json"
   },
   {
+    "url": "https://store.mktpl.minecraft-services.net/api/v2.0/layout/pages/productId/ba9c9dde-3a53-40f3-9db1-5970ec2bd929",
+    "response": "SkinPacks\\Creators\\Exports\\ItemDetail_ECC1.json"
+  },
+  {
+    "url": "https://store.mktpl.minecraft-services.net/api/v2.0/layout/pages/ItemDetail_ba9c9dde-3a53-40f3-9db1-5970ec2bd929",
+    "response": "SkinPacks\\Creators\\Exports\\ItemDetail_ECC1.json"
+  },
+  {
+    "url": "https://store.mktpl.minecraft-services.net/api/v2.0/layout/pages/MultiItemPage_PersonaSkinSelector%7cSkinPack_ba9c9dde-3a53-40f3-9db1-5970ec2bd929",
+    "response": "SkinPacks\\Creators\\Exports\\Viewer_ECC1.json"
+  },
+  {
     "url": "https://store.mktpl.minecraft-services.net/api/v2.0/layout/pages/productId/f708ffdc-8551-4c19-a8d9-53dba4a9edab",
     "response": "SkinPacks\\Creators\\Exports\\ItemDetail_EHC1.json"
   },

@@ -1,0 +1,30 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "Item": {
+      "Id": "ba9c9dde-3a53-40f3-9db1-5970ec2bd929",
+      "Contents": [
+        {
+          "Id": "56664c35-ccba-48c7-b605-6bb82abd8f20",
+          "Url": "https://cdn.bedrock-cosmos.app/uss/56664/ECC1.zip",
+          "MaxClientVersion": "65535.65535.65535",
+          "MinClientVersion": "1.2.0",
+          "Tags": [],
+          "Type": "skinbinary"
+        }
+      ],
+      "DisplayProperties": {
+        "creatorName": "Exports",
+        "purchasable": false,
+        "packIdentity": [
+          {
+            "type": "skinpack",
+            "uuid": "56664c35-ccba-48c7-b605-6bb82abd8f20",
+            "version": "1.0.0"
+          }
+        ]
+      }
+    }
+  }
+}

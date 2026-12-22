@@ -1,0 +1,44 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "Count": 1,
+    "Items": [
+      {
+        "Id": "ba9c9dde-3a53-40f3-9db1-5970ec2bd929",
+        "Type": "bundle",
+        "Title": {
+          "NEUTRAL": "Christmas Skins 1",
+          "neutral": "Christmas Skins 1"
+        },
+        "Description": {
+          "NEUTRAL": "Express your festive side with a friend or partner using the 30 skins in this first jolly skin pack!",
+          "neutral": "Express your festive side with a friend or partner using the 30 skins in this first jolly skin pack!"
+        },
+        "ContentType": "MarketplaceDurableCatalog_V1.2",
+        "Tags": [
+          "ba9c9dde-3a53-40f3-9db1-5970ec2bd929",
+          "56664c35-ccba-48c7-b605-6bb82abd8f20",
+          "skinpack",
+          "has_skinpack",
+          "3P"
+        ],
+        "CreationDate": "2026-12-22T03:36:10Z",
+        "LastModifiedDate": "2026-12-22T03:36:10Z",
+        "DisplayProperties": {
+          "creatorName": "Exports",
+          "offerId": "ba9c9dde-3a53-40f3-9db1-5970ec2bd929",
+          "purchasable": false,
+          "packIdentity": [
+            {
+              "type": "skinpack",
+              "uuid": "56664c35-ccba-48c7-b605-6bb82abd8f20",
+              "version": "1.0.0"
+            }
+          ]
+        }
+      }
+    ],
+    "ConfigurationName": "DEFAULT"
+  }
+}
