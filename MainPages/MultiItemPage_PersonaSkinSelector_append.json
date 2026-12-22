@@ -1,4 +1,4 @@
-{
+﻿{
   "controlId": "SkinPackList",
   "components": [
     {
@@ -7,7 +7,11 @@
         "style": {
           "highlightColor": [],
           "alignment": "Left",
-          "textColor": [1.0, 1.0, 1.0],
+          "textColor": [
+            1.0,
+            1.0,
+            1.0
+          ],
           "font": "MinecraftTen",
           "showBackground": false,
           "showOutline": false,
@@ -29,6 +33,251 @@
     },
     {
       "items": [
+        {
+          "id": "aa8a18de-f2b0-40be-bc70-c4cd9dd6ae62",
+          "contentType": "MarketplaceDurableCatalog_V1.2",
+          "title": "BionicBen Skin Pack",
+          "creatorName": "BionicBen",
+          "thumbnail": {
+            "tag": "Thumbnail",
+            "type": "Thumbnail",
+            "url": "https://bedrock-cosmos.app/thumbnails/BionicBenSkinPack_thumbnail.jpg",
+            "urlWithResolution": "https://bedrock-cosmos.app/thumbnails/BionicBenSkinPack_thumbnail.jpg?width=800&height=450"
+          },
+          "linksToInfo": {
+            "linksTo": "MultiItemPage_PersonaSkinSelector%7cSkinPack_aa8a18de-f2b0-40be-bc70-c4cd9dd6ae62",
+            "linkType": "pageId",
+            "displayType": "store_layout.skin_selector_screen",
+            "navigateInPlace": false
+          },
+          "statistics": {
+            "skins": 30,
+            "worlds": 0,
+            "textures": 0,
+            "behaviors": 0,
+            "addOns": 0
+          },
+          "ownership": "Purchased",
+          "packType": "SkinPack",
+          "packIdentity": [
+            {
+              "type": "skinpack",
+              "uuid": "248868b1-e260-4434-b56b-b41a48f57b91",
+              "version": "1.0.0"
+            }
+          ],
+          "startDate": "2020-01-01T12:00:00Z",
+          "namedLinksToInfoMap": {
+            "dr.expanded_skins": {
+              "linksTo": "MultiItemPage_PersonaSkinSelector%7cSkinPack_aa8a18de-f2b0-40be-bc70-c4cd9dd6ae62",
+              "linkType": "pageId",
+              "displayType": "store_layout.skin_selector_screen",
+              "navigateInPlace": false
+            },
+            "dr.see_in_store": {
+              "linksTo": "ItemDetail_aa8a18de-f2b0-40be-bc70-c4cd9dd6ae62",
+              "linkType": "pageId",
+              "displayType": "store_layout.store_data_driven_screen",
+              "navigateInPlace": false
+            }
+          }
+        },
+        {
+          "id": "b1026ea3-1c85-492d-aa01-21a1d51829fe",
+          "contentType": "MarketplaceDurableCatalog_V1.2",
+          "title": "Alleis Skin Pack",
+          "creatorName": "Alleis Elis",
+          "thumbnail": {
+            "tag": "Thumbnail",
+            "type": "Thumbnail",
+            "url": "https://bedrock-cosmos.app/thumbnails/AlleisSkinPack_Update2_thumbnail.jpg",
+            "urlWithResolution": "https://bedrock-cosmos.app/thumbnails/AlleisSkinPack_Update2_thumbnail.jpg?width=800&height=450"
+          },
+          "linksToInfo": {
+            "linksTo": "MultiItemPage_PersonaSkinSelector%7cSkinPack_b1026ea3-1c85-492d-aa01-21a1d51829fe",
+            "linkType": "pageId",
+            "displayType": "store_layout.skin_selector_screen",
+            "navigateInPlace": false
+          },
+          "statistics": {
+            "skins": 190,
+            "worlds": 0,
+            "textures": 0,
+            "behaviors": 0,
+            "addOns": 0
+          },
+          "ownership": "Purchased",
+          "packType": "SkinPack",
+          "packIdentity": [
+            {
+              "type": "skinpack",
+              "uuid": "4c7836bf-ea15-46ec-9868-33fe9b455631",
+              "version": "1.3.9"
+            }
+          ],
+          "startDate": "2026-06-17T07:17:02Z",
+          "namedLinksToInfoMap": {
+            "dr.expanded_skins": {
+              "linksTo": "MultiItemPage_PersonaSkinSelector%7cSkinPack_b1026ea3-1c85-492d-aa01-21a1d51829fe",
+              "linkType": "pageId",
+              "displayType": "store_layout.skin_selector_screen",
+              "navigateInPlace": false
+            },
+            "dr.see_in_store": {
+              "linksTo": "ItemDetail_b1026ea3-1c85-492d-aa01-21a1d51829fe",
+              "linkType": "pageId",
+              "displayType": "store_layout.store_data_driven_screen",
+              "navigateInPlace": false
+            }
+          }
+        },
+        {
+          "id": "b20dc966-1071-4845-a7a0-b0d2acb253ce",
+          "contentType": "MarketplaceDurableCatalog_V1.2",
+          "title": "LEGO(R) Minecraft(TM) Skin Pack",
+          "creatorName": "YEH",
+          "thumbnail": {
+            "tag": "Thumbnail",
+            "type": "Thumbnail",
+            "url": "https://bedrock-cosmos.app/thumbnails/YEHLegoMinecraftSkinPack_thumbnail.jpg",
+            "urlWithResolution": "https://bedrock-cosmos.app/thumbnails/YEHLegoMinecraftSkinPack_thumbnail.jpg?width=800&height=450"
+          },
+          "linksToInfo": {
+            "linksTo": "MultiItemPage_PersonaSkinSelector%7cSkinPack_b20dc966-1071-4845-a7a0-b0d2acb253ce",
+            "linkType": "pageId",
+            "displayType": "store_layout.skin_selector_screen",
+            "navigateInPlace": false
+          },
+          "statistics": {
+            "skins": 119,
+            "worlds": 0,
+            "textures": 0,
+            "behaviors": 0,
+            "addOns": 0
+          },
+          "ownership": "Purchased",
+          "packType": "SkinPack",
+          "packIdentity": [
+            {
+              "type": "skinpack",
+              "uuid": "f978adc0-729f-406d-bc0c-08cfbf5f9c30",
+              "version": "1.0.0"
+            }
+          ],
+          "startDate": "2026-05-19T04:16:15Z",
+          "namedLinksToInfoMap": {
+            "dr.expanded_skins": {
+              "linksTo": "MultiItemPage_PersonaSkinSelector%7cSkinPack_b20dc966-1071-4845-a7a0-b0d2acb253ce",
+              "linkType": "pageId",
+              "displayType": "store_layout.skin_selector_screen",
+              "navigateInPlace": false
+            },
+            "dr.see_in_store": {
+              "linksTo": "ItemDetail_b20dc966-1071-4845-a7a0-b0d2acb253ce",
+              "linkType": "pageId",
+              "displayType": "store_layout.store_data_driven_screen",
+              "navigateInPlace": false
+            }
+          }
+        },
+        {
+          "id": "74694ab4-178f-4c60-a0dd-96ec4627390e",
+          "contentType": "MarketplaceDurableCatalog_V1.2",
+          "title": "SRG's Voxel Skin Pack",
+          "creatorName": "SRG64",
+          "thumbnail": {
+            "tag": "Thumbnail",
+            "type": "Thumbnail",
+            "url": "https://bedrock-cosmos.app/thumbnails/SRGsVoxelSkinPack_Update2_thumbnail.jpg",
+            "urlWithResolution": "https://bedrock-cosmos.app/thumbnails/SRGsVoxelSkinPack_Update2_thumbnail.jpg?width=800&height=450"
+          },
+          "linksToInfo": {
+            "linksTo": "MultiItemPage_PersonaSkinSelector%7cSkinPack_74694ab4-178f-4c60-a0dd-96ec4627390e",
+            "linkType": "pageId",
+            "displayType": "store_layout.skin_selector_screen",
+            "navigateInPlace": false
+          },
+          "statistics": {
+            "skins": 85,
+            "worlds": 0,
+            "textures": 0,
+            "behaviors": 0,
+            "addOns": 0
+          },
+          "ownership": "Purchased",
+          "packType": "SkinPack",
+          "packIdentity": [
+            {
+              "type": "skinpack",
+              "uuid": "d3fabdf1-3e91-4903-ac95-db2b2d752f8e",
+              "version": "1.3.1"
+            }
+          ],
+          "startDate": "2026-07-08T03:32:10Z",
+          "namedLinksToInfoMap": {
+            "dr.expanded_skins": {
+              "linksTo": "MultiItemPage_PersonaSkinSelector%7cSkinPack_74694ab4-178f-4c60-a0dd-96ec4627390e",
+              "linkType": "pageId",
+              "displayType": "store_layout.skin_selector_screen",
+              "navigateInPlace": false
+            },
+            "dr.see_in_store": {
+              "linksTo": "ItemDetail_74694ab4-178f-4c60-a0dd-96ec4627390e",
+              "linkType": "pageId",
+              "displayType": "store_layout.store_data_driven_screen",
+              "navigateInPlace": false
+            }
+          }
+        },
+        {
+          "id": "60a2047b-fe99-4a1d-9ccf-79d6a9b63adb",
+          "contentType": "MarketplaceDurableCatalog_V1.2",
+          "title": "Doctor Who Skins Volume I",
+          "creatorName": "Minecraft",
+          "thumbnail": {
+            "tag": "Thumbnail",
+            "type": "Thumbnail",
+            "url": "https://xforgeassets001.xboxlive.com/pf-title-6af55d1d10b42870-e9d1/f512ceae-67a7-40d1-84f2-7b4ef380f27e/DrWho1_Thumbnail_0.jpg",
+            "urlWithResolution": "https://xforgeassets001.xboxlive.com/pf-title-6af55d1d10b42870-e9d1/f512ceae-67a7-40d1-84f2-7b4ef380f27e/DrWho1_Thumbnail_0.jpg?width=800&height=450"
+          },
+          "linksToInfo": {
+            "linksTo": "MultiItemPage_PersonaSkinSelector%7cSkinPack_60a2047b-fe99-4a1d-9ccf-79d6a9b63adb",
+            "linkType": "pageId",
+            "displayType": "store_layout.skin_selector_screen",
+            "navigateInPlace": false
+          },
+          "statistics": {
+            "skins": 50,
+            "worlds": 0,
+            "textures": 0,
+            "behaviors": 0,
+            "addOns": 0
+          },
+          "ownership": "Purchased",
+          "packType": "SkinPack",
+          "packIdentity": [
+            {
+              "type": "skinpack",
+              "uuid": "e58fb8eb-0e70-4c89-9f60-e7a4a72f9061",
+              "version": "1.0.6"
+            }
+          ],
+          "startDate": "2019-12-09T18:00:00Z",
+          "namedLinksToInfoMap": {
+            "dr.expanded_skins": {
+              "linksTo": "MultiItemPage_PersonaSkinSelector%7cSkinPack_60a2047b-fe99-4a1d-9ccf-79d6a9b63adb",
+              "linkType": "pageId",
+              "displayType": "store_layout.skin_selector_screen",
+              "navigateInPlace": false
+            },
+            "dr.see_in_store": {
+              "linksTo": "ItemDetail_60a2047b-fe99-4a1d-9ccf-79d6a9b63adb",
+              "linkType": "pageId",
+              "displayType": "store_layout.store_data_driven_screen",
+              "navigateInPlace": false
+            }
+          }
+        },
         {
           "id": "1fc32dd0-b399-4255-a4c7-e6e262a40ab6",
           "contentType": "MarketplaceDurableCatalog_V1.2",
@@ -80,7 +329,7 @@
           }
         }
       ],
-      "totalItems": 1,
+      "totalItems": 6,
       "linksTo": "MultiItemPage_Inventory",
       "linksToInfo": {
         "linksTo": "MultiItemPage_Inventory",
@@ -90,7 +339,7 @@
       },
       "customStoreRowConfiguration": {
         "seeAllVisible": false,
-        "maxOffers": 1,
+        "maxOffers": 6,
         "arrowsVisible": false,
         "visibleOffersPerRow": 0
       },
