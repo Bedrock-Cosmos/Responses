@@ -288,10 +288,10 @@
                 },
                 "binaries": [
                   {
-                    "url": "https://content2.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/5323a888-dacd-42cc-ac6b-ebdf8ce1e0e6/primary.zip"
+                    "url": "https://content2.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/6ca6021c-fad3-4e4d-9c38-22bf6473fc5f/primary.zip"
                   },
                   {
-                    "url": "https://content2.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/e92c8f7b-49c5-45fe-9e32-fd157b60284c/secondary.zip"
+                    "url": "https://content2.prod.catalog.playfab.com/pf-namespace-b63a0803d3653643/bf571581-e676-48db-8443-cbb9262281ea/secondary.zip"
                   }
                 ],
                 "type": "purchaseInfoComp",
