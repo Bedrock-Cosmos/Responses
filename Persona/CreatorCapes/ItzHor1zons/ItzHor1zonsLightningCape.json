@@ -1,0 +1,30 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "Item": {
+      "Id": "72a98b4d-8072-4c15-8d37-84757012d9cc",
+      "Contents": [
+        {
+          "Id": "0a1b1fb2-3296-4fe5-a81c-8efaae2ac210",
+          "Url": "https://capes.bedrock-cosmos.app/zips/CreatorCapes/ItzHor1zons/ItzHor1zonsLightningCape.zip",
+          "MaxClientVersion": "65535.65535.65535",
+          "MinClientVersion": "1.16.0",
+          "Type": "personabinary"
+        }
+      ],
+      "DisplayProperties": {
+        "creatorName": "ItzHor1zons",
+        "originalCreatorId": "9926cc22-2eb0-4bd4-a39d-76c8082a1c58",
+        "purchasable": true,
+        "packIdentity": [
+          {
+            "type": "persona_piece",
+            "uuid": "e3fdd4da-d880-4f36-8a82-60a736181dcb",
+            "version": "1.0.0"
+          }
+        ]
+      }
+    }
+  }
+}

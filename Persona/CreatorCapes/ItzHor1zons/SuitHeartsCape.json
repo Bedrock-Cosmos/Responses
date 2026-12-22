@@ -1,0 +1,30 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "Item": {
+      "Id": "483b0943-8ddc-4b8f-83a3-888f144e57ef",
+      "Contents": [
+        {
+          "Id": "98995c2d-a7cc-40b1-a144-0662a4e8e19a",
+          "Url": "https://capes.bedrock-cosmos.app/zips/CreatorCapes/ItzHor1zons/SuitHeartsCape.zip",
+          "MaxClientVersion": "65535.65535.65535",
+          "MinClientVersion": "1.16.0",
+          "Type": "personabinary"
+        }
+      ],
+      "DisplayProperties": {
+        "creatorName": "ItzHor1zons",
+        "originalCreatorId": "9926cc22-2eb0-4bd4-a39d-76c8082a1c58",
+        "purchasable": true,
+        "packIdentity": [
+          {
+            "type": "persona_piece",
+            "uuid": "7828c109-6d87-4d23-975c-dc292319ae77",
+            "version": "1.0.0"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "Item": {
+      "Id": "1606c501-11f9-4924-b0f8-83dfa226cef3",
+      "Contents": [
+        {
+          "Id": "83dafee2-75d0-4fb6-ba95-b874539835c1",
+          "Url": "https://capes.bedrock-cosmos.app/zips/CreatorCapes/ItzHor1zons/ItzHor1zonsSnowflakeCape.zip",
+          "MaxClientVersion": "65535.65535.65535",
+          "MinClientVersion": "1.16.0",
+          "Type": "personabinary"
+        }
+      ],
+      "DisplayProperties": {
+        "creatorName": "ItzHor1zons",
+        "originalCreatorId": "9926cc22-2eb0-4bd4-a39d-76c8082a1c58",
+        "purchasable": true,
+        "packIdentity": [
+          {
+            "type": "persona_piece",
+            "uuid": "6a9ad379-b8e6-4426-a19c-d4430183e632",
+            "version": "1.0.0"
+          }
+        ]
+      }
+    }
+  }
+}

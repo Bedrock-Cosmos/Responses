@@ -1,0 +1,30 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "Item": {
+      "Id": "02b56b1f-2b18-439d-92c3-e4a7dd53de34",
+      "Contents": [
+        {
+          "Id": "46b8e371-1aa0-4c20-a46e-57152b04a2e0",
+          "Url": "https://capes.bedrock-cosmos.app/zips/CreatorCapes/ItzHor1zons/ItzHor1zonsCakeCape.zip",
+          "MaxClientVersion": "65535.65535.65535",
+          "MinClientVersion": "1.16.0",
+          "Type": "personabinary"
+        }
+      ],
+      "DisplayProperties": {
+        "creatorName": "ItzHor1zons",
+        "originalCreatorId": "9926cc22-2eb0-4bd4-a39d-76c8082a1c58",
+        "purchasable": true,
+        "packIdentity": [
+          {
+            "type": "persona_piece",
+            "uuid": "0c9eb99e-0508-462b-93d4-231b68f0ca34",
+            "version": "1.0.0"
+          }
+        ]
+      }
+    }
+  }
+}

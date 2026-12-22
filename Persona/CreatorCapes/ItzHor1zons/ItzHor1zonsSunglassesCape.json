@@ -1,0 +1,30 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "Item": {
+      "Id": "8ab4f2ab-2980-43b5-843b-e6fbcb8df6d5",
+      "Contents": [
+        {
+          "Id": "d4c6e995-ecbd-4dee-8be9-4ac75c2ee4e7",
+          "Url": "https://capes.bedrock-cosmos.app/zips/CreatorCapes/ItzHor1zons/ItzHor1zonsSunglassesCape.zip",
+          "MaxClientVersion": "65535.65535.65535",
+          "MinClientVersion": "1.16.0",
+          "Type": "personabinary"
+        }
+      ],
+      "DisplayProperties": {
+        "creatorName": "ItzHor1zons",
+        "originalCreatorId": "9926cc22-2eb0-4bd4-a39d-76c8082a1c58",
+        "purchasable": true,
+        "packIdentity": [
+          {
+            "type": "persona_piece",
+            "uuid": "622579f7-3240-4bad-a1f6-12c245fe1fa5",
+            "version": "1.0.0"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -422,13 +422,13 @@
       }
     },
     {
-      "linksTo": "PersonaCreatorPage_master_player_account!Oxynix",
+      "linksTo": "DressingRoom_Capes",
       "linksToInfo": {
-        "linksTo": "PersonaCreatorPage_master_player_account!Oxynix",
-        "linkType": "external",
+        "linksTo": "DressingRoom_Capes",
+        "linkType": "pageId",
         "displayType": "store_layout.character_creator_screen",
         "screenTitle": {
-          "value": "Oxynix",
+          "value": "profileScreen.Header",
           "replacements": []
         },
         "navigateInPlace": false
@@ -467,7 +467,7 @@
       "startDate": "2026-10-20T21:39:45Z",
       "namedLinksToInfoMap": {
         "dr.persona_creator_page": {
-          "linksTo": "PersonaCreatorPage_master_player_account!Oxynix",
+          "linksTo": "DressingRoom_Capes",
           "linkType": "external",
           "displayType": "store_layout.character_creator_screen",
           "navigateInPlace": false
@@ -475,35 +475,35 @@
       }
     },
     {
-      "linksTo": "PersonaCreatorPage_master_player_account!Sability",
+      "linksTo": "DressingRoom_Capes",
       "linksToInfo": {
-        "linksTo": "PersonaCreatorPage_master_player_account!Sability",
-        "linkType": "external",
+        "linksTo": "DressingRoom_Capes",
+        "linkType": "pageId",
         "displayType": "store_layout.character_creator_screen",
         "screenTitle": {
-          "value": "Sability",
+          "value": "profileScreen.Header",
           "replacements": []
         },
         "navigateInPlace": false
       },
       "thumbnailPreviewOnly": true,
       "id": "00000000-0000-0000-0000-000000000010",
-      "flags": [],
+      "flags": ["New"],
       "contentType": "PersonaDurable",
-      "title": "Fracture Cape",
-      "creatorName": "Sability",
+      "title": "Mini Christmas Tree Cape",
+      "creatorName": "ItzHor1zons",
       "thumbnail": {
         "tag": "Thumbnail",
         "type": "Thumbnail",
-        "url": "https://capes.bedrock-cosmos.app/icons/CreatorCapes/Sability/FractureCape.png",
-        "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/CreatorCapes/Sability/FractureCape.png?width=800&height=450"
+        "url": "https://capes.bedrock-cosmos.app/icons/CreatorCapes/ItzHor1zons/MiniChristmasTreeCape.png",
+        "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/CreatorCapes/ItzHor1zons/MiniChristmasTreeCape.png"
       },
       "price": {
+        "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
         "listPrice": 0,
         "realmsInfo": {
           "inRealmsPlus": false
         },
-        "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
         "virtualCurrencyType": "Minecoin"
       },
       "pieceType": "persona_capes",
@@ -513,14 +513,14 @@
       "packIdentity": [
         {
           "type": "persona_piece",
-          "uuid": "0583eb6e-53f5-4298-9d1d-68c0f26fb2a2",
+          "uuid": "81d876f1-11c3-4a68-9ff0-d8df1f7c8ae1",
           "version": "1.0.0"
         }
       ],
-      "startDate": "2026-10-20T22:16:37Z",
+      "startDate": "2026-12-22T07:57:00Z",
       "namedLinksToInfoMap": {
         "dr.persona_creator_page": {
-          "linksTo": "PersonaCreatorPage_master_player_account!Sability",
+          "linksTo": "DressingRoom_Capes",
           "linkType": "external",
           "displayType": "store_layout.character_creator_screen",
           "navigateInPlace": false

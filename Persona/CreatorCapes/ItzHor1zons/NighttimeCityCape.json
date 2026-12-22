@@ -1,0 +1,30 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "Item": {
+      "Id": "8c2451eb-c7f7-46a1-ae22-6b0068dcb653",
+      "Contents": [
+        {
+          "Id": "27d059a9-f5cb-4ece-8c09-6ee8a4366cb1",
+          "Url": "https://capes.bedrock-cosmos.app/zips/CreatorCapes/ItzHor1zons/NighttimeCityCape.zip",
+          "MaxClientVersion": "65535.65535.65535",
+          "MinClientVersion": "1.16.0",
+          "Type": "personabinary"
+        }
+      ],
+      "DisplayProperties": {
+        "creatorName": "ItzHor1zons",
+        "originalCreatorId": "9926cc22-2eb0-4bd4-a39d-76c8082a1c58",
+        "purchasable": true,
+        "packIdentity": [
+          {
+            "type": "persona_piece",
+            "uuid": "662a96a7-92f1-4817-ae3b-92450431efc6",
+            "version": "1.0.0"
+          }
+        ]
+      }
+    }
+  }
+}

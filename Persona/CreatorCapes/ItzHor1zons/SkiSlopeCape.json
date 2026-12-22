@@ -1,0 +1,30 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "Item": {
+      "Id": "bad75839-32a8-4848-983b-383a7617efa7",
+      "Contents": [
+        {
+          "Id": "49c9cf47-c953-4c7c-ba3a-1fe44cb499ae",
+          "Url": "https://capes.bedrock-cosmos.app/zips/CreatorCapes/ItzHor1zons/SkiSlopeCape.zip",
+          "MaxClientVersion": "65535.65535.65535",
+          "MinClientVersion": "1.16.0",
+          "Type": "personabinary"
+        }
+      ],
+      "DisplayProperties": {
+        "creatorName": "ItzHor1zons",
+        "originalCreatorId": "9926cc22-2eb0-4bd4-a39d-76c8082a1c58",
+        "purchasable": true,
+        "packIdentity": [
+          {
+            "type": "persona_piece",
+            "uuid": "83c2206f-3fb7-49c7-8830-657885b5e07f",
+            "version": "1.0.0"
+          }
+        ]
+      }
+    }
+  }
+}

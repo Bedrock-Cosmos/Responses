@@ -1,0 +1,30 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "Item": {
+      "Id": "6c836872-aadc-4f97-bcad-b1a141dca9fe",
+      "Contents": [
+        {
+          "Id": "c644170c-7660-43c7-8847-6a8e623bfcca",
+          "Url": "https://capes.bedrock-cosmos.app/zips/CreatorCapes/ItzHor1zons/SuitClubsCape.zip",
+          "MaxClientVersion": "65535.65535.65535",
+          "MinClientVersion": "1.16.0",
+          "Type": "personabinary"
+        }
+      ],
+      "DisplayProperties": {
+        "creatorName": "ItzHor1zons",
+        "originalCreatorId": "9926cc22-2eb0-4bd4-a39d-76c8082a1c58",
+        "purchasable": true,
+        "packIdentity": [
+          {
+            "type": "persona_piece",
+            "uuid": "51caa28e-6bf0-4eb1-8901-fa005306d9c7",
+            "version": "1.0.0"
+          }
+        ]
+      }
+    }
+  }
+}

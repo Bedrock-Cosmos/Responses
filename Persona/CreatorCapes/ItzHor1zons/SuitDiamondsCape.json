@@ -1,0 +1,30 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "Item": {
+      "Id": "ba13f3ee-0933-4ec2-87a5-f8859ec04694",
+      "Contents": [
+        {
+          "Id": "e2d7996f-6b5f-4e06-a325-03df04be6df0",
+          "Url": "https://capes.bedrock-cosmos.app/zips/CreatorCapes/ItzHor1zons/SuitDiamondsCape.zip",
+          "MaxClientVersion": "65535.65535.65535",
+          "MinClientVersion": "1.16.0",
+          "Type": "personabinary"
+        }
+      ],
+      "DisplayProperties": {
+        "creatorName": "ItzHor1zons",
+        "originalCreatorId": "9926cc22-2eb0-4bd4-a39d-76c8082a1c58",
+        "purchasable": true,
+        "packIdentity": [
+          {
+            "type": "persona_piece",
+            "uuid": "43c2a7f7-e40e-44f9-987c-f6f21ab55678",
+            "version": "1.0.0"
+          }
+        ]
+      }
+    }
+  }
+}

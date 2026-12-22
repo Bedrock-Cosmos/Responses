@@ -1,0 +1,30 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "Item": {
+      "Id": "6fc5e5c3-4d68-4f67-b7b6-33067d212b3c",
+      "Contents": [
+        {
+          "Id": "3da0b870-a448-4819-a35d-ba40f1fe0874",
+          "Url": "https://capes.bedrock-cosmos.app/zips/CreatorCapes/ItzHor1zons/MiniChristmasTreeCape.zip",
+          "MaxClientVersion": "65535.65535.65535",
+          "MinClientVersion": "1.16.0",
+          "Type": "personabinary"
+        }
+      ],
+      "DisplayProperties": {
+        "creatorName": "ItzHor1zons",
+        "originalCreatorId": "9926cc22-2eb0-4bd4-a39d-76c8082a1c58",
+        "purchasable": true,
+        "packIdentity": [
+          {
+            "type": "persona_piece",
+            "uuid": "81d876f1-11c3-4a68-9ff0-d8df1f7c8ae1",
+            "version": "1.0.0"
+          }
+        ]
+      }
+    }
+  }
+}

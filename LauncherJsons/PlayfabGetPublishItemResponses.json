@@ -644,6 +644,66 @@
     "response": "Persona\\CreatorCapes\\ItzHor1zons\\ItzHor1zonsCape.json"
   },
   {
+    "uuid": "7a9ca7cf-8ebe-44a8-bb41-6eee384350c5",
+    "response": "Persona\\CreatorCapes\\ItzHor1zons\\DesertSunriseCape.json"
+  },
+  {
+    "uuid": "49015c26-3ae8-4f19-8f32-85f15112b3d1",
+    "response": "Persona\\CreatorCapes\\ItzHor1zons\\FlyingSoulCape.json"
+  },
+  {
+    "uuid": "02b56b1f-2b18-439d-92c3-e4a7dd53de34",
+    "response": "Persona\\CreatorCapes\\ItzHor1zons\\ItzHor1zonsCakeCape.json"
+  },
+  {
+    "uuid": "72a98b4d-8072-4c15-8d37-84757012d9cc",
+    "response": "Persona\\CreatorCapes\\ItzHor1zons\\ItzHor1zonsLightningCape.json"
+  },
+  {
+    "uuid": "1606c501-11f9-4924-b0f8-83dfa226cef3",
+    "response": "Persona\\CreatorCapes\\ItzHor1zons\\ItzHor1zonsSnowflakeCape.json"
+  },
+  {
+    "uuid": "8ab4f2ab-2980-43b5-843b-e6fbcb8df6d5",
+    "response": "Persona\\CreatorCapes\\ItzHor1zons\\ItzHor1zonsSunglassesCape.json"
+  },
+  {
+    "uuid": "6fc5e5c3-4d68-4f67-b7b6-33067d212b3c",
+    "response": "Persona\\CreatorCapes\\ItzHor1zons\\MiniChristmasTreeCape.json"
+  },
+  {
+    "uuid": "8c2451eb-c7f7-46a1-ae22-6b0068dcb653",
+    "response": "Persona\\CreatorCapes\\ItzHor1zons\\NighttimeCityCape.json"
+  },
+  {
+    "uuid": "a8e7883c-f105-4ffd-b1a9-0ce11eb3ef14",
+    "response": "Persona\\CreatorCapes\\ItzHor1zons\\PileOBooks.json"
+  },
+  {
+    "uuid": "bad75839-32a8-4848-983b-383a7617efa7",
+    "response": "Persona\\CreatorCapes\\ItzHor1zons\\SkiSlopeCape.json"
+  },
+  {
+    "uuid": "35c22d8d-aa63-4da1-8660-d6f13e08783c",
+    "response": "Persona\\CreatorCapes\\ItzHor1zons\\SkyscraperCape.json"
+  },
+  {
+    "uuid": "6c836872-aadc-4f97-bcad-b1a141dca9fe",
+    "response": "Persona\\CreatorCapes\\ItzHor1zons\\SuitClubsCape.json"
+  },
+  {
+    "uuid": "ba13f3ee-0933-4ec2-87a5-f8859ec04694",
+    "response": "Persona\\CreatorCapes\\ItzHor1zons\\SuitDiamondsCape.json"
+  },
+  {
+    "uuid": "483b0943-8ddc-4b8f-83a3-888f144e57ef",
+    "response": "Persona\\CreatorCapes\\ItzHor1zons\\SuitHeartsCape.json"
+  },
+  {
+    "uuid": "30993e3e-cba6-4e81-afcb-c5b407733315",
+    "response": "Persona\\CreatorCapes\\ItzHor1zons\\SuitSpadesCape.json"
+  },
+  {
     "uuid": "720e267e-ef85-4a29-a1b9-066a0c00901e",
     "response": "Persona\\CreatorCapes\\NAC\\NACCape.json"
   },
