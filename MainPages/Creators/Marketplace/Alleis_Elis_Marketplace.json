@@ -285,6 +285,174 @@
                     "namedLinksToInfoMap": {}
                   },
                   {
+                    "id": "58c6624f-8d64-419a-ba0b-3671162cb4ae",
+                    "contentType": "MarketplaceDurableCatalog_V1.2",
+                    "title": "Elementary School Memories Skin Pack",
+                    "creatorName": "Alleis Elis",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://bedrock-cosmos.app/thumbnails/ElementarySchoolMemoriesSkinPack_thumbnail.jpg",
+                      "urlWithResolution": "https://bedrock-cosmos.app/thumbnails/ElementarySchoolMemoriesSkinPack_thumbnail.jpg?width=800&height=450"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "linksTo": "ItemDetail_58c6624f-8d64-419a-ba0b-3671162cb4ae",
+                    "linksToInfo": {
+                      "linksTo": "ItemDetail_58c6624f-8d64-419a-ba0b-3671162cb4ae",
+                      "linkType": "pageId",
+                      "displayType": "store_layout.store_data_driven_screen",
+                      "screenTitle": {
+                        "value": "Elementary School Memories Skin Pack",
+                        "replacements": []
+                      },
+                      "navigateInPlace": false
+                    },
+                    "statistics": {
+                      "skins": 22,
+                      "worlds": 0,
+                      "textures": 0,
+                      "behaviors": 0,
+                      "addOns": 0
+                    },
+                    "flags": [],
+                    "ownership": "NotOwned",
+                    "packType": "SkinPack",
+                    "packIdentity": [
+                      {
+                        "type": "skinpack",
+                        "uuid": "7da9296e-ac6d-432a-9d8c-d610fbcf6304",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "contents": [],
+                    "platformRestricted": false,
+                    "iconOverlay": [],
+                    "descriptionLineByLine": [],
+                    "startDate": "2026-12-28T06:16:19Z",
+                    "subscription": [],
+                    "thumbnailPreviewOnly": false,
+                    "namedLinksToInfoMap": {}
+                  },
+                  {
+                    "id": "f99ad96c-23f8-4c33-be45-26cdf78ebb58",
+                    "contentType": "MarketplaceDurableCatalog_V1.2",
+                    "title": "High School Seifuku Skin Pack",
+                    "creatorName": "Alleis Elis",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://bedrock-cosmos.app/thumbnails/HighSchoolSeifukuSkinPack_thumbnail.jpg",
+                      "urlWithResolution": "https://bedrock-cosmos.app/thumbnails/HighSchoolSeifukuSkinPack_thumbnail.jpg?width=800&height=450"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "linksTo": "ItemDetail_f99ad96c-23f8-4c33-be45-26cdf78ebb58",
+                    "linksToInfo": {
+                      "linksTo": "ItemDetail_f99ad96c-23f8-4c33-be45-26cdf78ebb58",
+                      "linkType": "pageId",
+                      "displayType": "store_layout.store_data_driven_screen",
+                      "screenTitle": {
+                        "value": "High School Seifuku Skin Pack",
+                        "replacements": []
+                      },
+                      "navigateInPlace": false
+                    },
+                    "statistics": {
+                      "skins": 12,
+                      "worlds": 0,
+                      "textures": 0,
+                      "behaviors": 0,
+                      "addOns": 0
+                    },
+                    "flags": [],
+                    "ownership": "NotOwned",
+                    "packType": "SkinPack",
+                    "packIdentity": [
+                      {
+                        "type": "skinpack",
+                        "uuid": "a0a1bd2f-416c-41dc-9f28-8f67433c3ae8",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "contents": [],
+                    "platformRestricted": false,
+                    "iconOverlay": [],
+                    "descriptionLineByLine": [],
+                    "startDate": "2026-12-28T06:16:19Z",
+                    "subscription": [],
+                    "thumbnailPreviewOnly": false,
+                    "namedLinksToInfoMap": {}
+                  },
+                  {
+                    "id": "1d07796a-ce83-4a26-a13f-5a49b7eb345a",
+                    "contentType": "MarketplaceDurableCatalog_V1.2",
+                    "title": "Swimmers",
+                    "creatorName": "Alleis Elis",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://bedrock-cosmos.app/thumbnails/Swimmers_thumbnail.jpg",
+                      "urlWithResolution": "https://bedrock-cosmos.app/thumbnails/Swimmers_thumbnail.jpg?width=800&height=450"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "linksTo": "ItemDetail_1d07796a-ce83-4a26-a13f-5a49b7eb345a",
+                    "linksToInfo": {
+                      "linksTo": "ItemDetail_1d07796a-ce83-4a26-a13f-5a49b7eb345a",
+                      "linkType": "pageId",
+                      "displayType": "store_layout.store_data_driven_screen",
+                      "screenTitle": {
+                        "value": "Swimmers",
+                        "replacements": []
+                      },
+                      "navigateInPlace": false
+                    },
+                    "statistics": {
+                      "skins": 24,
+                      "worlds": 0,
+                      "textures": 0,
+                      "behaviors": 0,
+                      "addOns": 0
+                    },
+                    "flags": [],
+                    "ownership": "NotOwned",
+                    "packType": "SkinPack",
+                    "packIdentity": [
+                      {
+                        "type": "skinpack",
+                        "uuid": "9a31bf40-b812-4ed5-9c85-f02c09d608b7",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "contents": [],
+                    "platformRestricted": false,
+                    "iconOverlay": [],
+                    "descriptionLineByLine": [],
+                    "startDate": "2026-12-28T06:16:19Z",
+                    "subscription": [],
+                    "thumbnailPreviewOnly": false,
+                    "namedLinksToInfoMap": {}
+                  },
+                  {
                     "id": "ee2e819d-323d-4245-b2a5-b679ae961402",
                     "contentType": "MarketplaceDurableCatalog_V1.2",
                     "title": "Various Girls",
@@ -341,7 +509,7 @@
                     "namedLinksToInfoMap": {}
                   }
                 ],
-                "totalItems": 3,
+                "totalItems": 6,
                 "type": "pagedItemListComp",
                 "$type": "PagedItemListComponent"
               }

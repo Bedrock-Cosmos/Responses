@@ -1,0 +1,44 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "Count": 1,
+    "Items": [
+      {
+        "Id": "f99ad96c-23f8-4c33-be45-26cdf78ebb58",
+        "Type": "bundle",
+        "Title": {
+          "NEUTRAL": "High School Seifuku Skin Pack",
+          "neutral": "High School Seifuku Skin Pack"
+        },
+        "Description": {
+          "NEUTRAL": "Embrace your youth with this skin pack featuring boys and girls in high school uniforms!\nFeatures 12 skins in total: 6 girls and 6 boys!",
+          "neutral": "Embrace your youth with this skin pack featuring boys and girls in high school uniforms!\nFeatures 12 skins in total: 6 girls and 6 boys!"
+        },
+        "ContentType": "MarketplaceDurableCatalog_V1.2",
+        "Tags": [
+          "f99ad96c-23f8-4c33-be45-26cdf78ebb58",
+          "a0a1bd2f-416c-41dc-9f28-8f67433c3ae8",
+          "skinpack",
+          "has_skinpack",
+          "3P"
+        ],
+        "CreationDate": "2026-12-28T06:16:19Z",
+        "LastModifiedDate": "2026-12-28T06:16:19Z",
+        "DisplayProperties": {
+          "creatorName": "Alleis Elis",
+          "offerId": "f99ad96c-23f8-4c33-be45-26cdf78ebb58",
+          "purchasable": false,
+          "packIdentity": [
+            {
+              "type": "skinpack",
+              "uuid": "a0a1bd2f-416c-41dc-9f28-8f67433c3ae8",
+              "version": "1.0.0"
+            }
+          ]
+        }
+      }
+    ],
+    "ConfigurationName": "DEFAULT"
+  }
+}

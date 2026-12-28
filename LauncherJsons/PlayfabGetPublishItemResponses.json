@@ -1659,6 +1659,18 @@
     "response": "SkinPacks\\Creators\\Alleis_Elis\\Binary_AlleisSlopPack.json"
   },
   {
+    "uuid": "58c6624f-8d64-419a-ba0b-3671162cb4ae",
+    "response": "SkinPacks\\Creators\\Alleis_Elis\\Binary_ElementarySchoolMemoriesSkinPack.json"
+  },
+  {
+    "uuid": "f99ad96c-23f8-4c33-be45-26cdf78ebb58",
+    "response": "SkinPacks\\Creators\\Alleis_Elis\\Binary_HighSchoolSeifukuSkinPack.json"
+  },
+  {
+    "uuid": "1d07796a-ce83-4a26-a13f-5a49b7eb345a",
+    "response": "SkinPacks\\Creators\\Alleis_Elis\\Binary_Swimmers.json"
+  },
+  {
     "uuid": "ee2e819d-323d-4245-b2a5-b679ae961402",
     "response": "SkinPacks\\Creators\\Alleis_Elis\\Binary_VariousGirls.json"
   },

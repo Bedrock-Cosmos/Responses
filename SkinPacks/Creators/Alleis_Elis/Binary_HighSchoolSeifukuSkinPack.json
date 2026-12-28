@@ -1,0 +1,30 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "Item": {
+      "Id": "f99ad96c-23f8-4c33-be45-26cdf78ebb58",
+      "Contents": [
+        {
+          "Id": "a0a1bd2f-416c-41dc-9f28-8f67433c3ae8",
+          "Url": "https://cdn.bedrock-cosmos.app/uss/a0a1b/HighSchoolSeifukuSkinPack.zip",
+          "MaxClientVersion": "65535.65535.65535",
+          "MinClientVersion": "1.2.0",
+          "Tags": [],
+          "Type": "skinbinary"
+        }
+      ],
+      "DisplayProperties": {
+        "creatorName": "Alleis Elis",
+        "purchasable": false,
+        "packIdentity": [
+          {
+            "type": "skinpack",
+            "uuid": "a0a1bd2f-416c-41dc-9f28-8f67433c3ae8",
+            "version": "1.0.0"
+          }
+        ]
+      }
+    }
+  }
+}

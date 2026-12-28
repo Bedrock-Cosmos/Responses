@@ -615,6 +615,42 @@
     "response": "SkinPacks\\Creators\\Alleis_Elis\\Viewer_AlleisSlopPack.json"
   },
   {
+    "url": "https://store.mktpl.minecraft-services.net/api/v2.0/layout/pages/productId/58c6624f-8d64-419a-ba0b-3671162cb4ae",
+    "response": "SkinPacks\\Creators\\Alleis_Elis\\ItemDetail_ElementarySchoolMemoriesSkinPack.json"
+  },
+  {
+    "url": "https://store.mktpl.minecraft-services.net/api/v2.0/layout/pages/ItemDetail_58c6624f-8d64-419a-ba0b-3671162cb4ae",
+    "response": "SkinPacks\\Creators\\Alleis_Elis\\ItemDetail_ElementarySchoolMemoriesSkinPack.json"
+  },
+  {
+    "url": "https://store.mktpl.minecraft-services.net/api/v2.0/layout/pages/MultiItemPage_PersonaSkinSelector%7cSkinPack_58c6624f-8d64-419a-ba0b-3671162cb4ae",
+    "response": "SkinPacks\\Creators\\Alleis_Elis\\Viewer_ElementarySchoolMemoriesSkinPack.json"
+  },
+  {
+    "url": "https://store.mktpl.minecraft-services.net/api/v2.0/layout/pages/productId/f99ad96c-23f8-4c33-be45-26cdf78ebb58",
+    "response": "SkinPacks\\Creators\\Alleis_Elis\\ItemDetail_HighSchoolSeifukuSkinPack.json"
+  },
+  {
+    "url": "https://store.mktpl.minecraft-services.net/api/v2.0/layout/pages/ItemDetail_f99ad96c-23f8-4c33-be45-26cdf78ebb58",
+    "response": "SkinPacks\\Creators\\Alleis_Elis\\ItemDetail_HighSchoolSeifukuSkinPack.json"
+  },
+  {
+    "url": "https://store.mktpl.minecraft-services.net/api/v2.0/layout/pages/MultiItemPage_PersonaSkinSelector%7cSkinPack_f99ad96c-23f8-4c33-be45-26cdf78ebb58",
+    "response": "SkinPacks\\Creators\\Alleis_Elis\\Viewer_HighSchoolSeifukuSkinPack.json"
+  },
+  {
+    "url": "https://store.mktpl.minecraft-services.net/api/v2.0/layout/pages/productId/1d07796a-ce83-4a26-a13f-5a49b7eb345a",
+    "response": "SkinPacks\\Creators\\Alleis_Elis\\ItemDetail_Swimmers.json"
+  },
+  {
+    "url": "https://store.mktpl.minecraft-services.net/api/v2.0/layout/pages/ItemDetail_1d07796a-ce83-4a26-a13f-5a49b7eb345a",
+    "response": "SkinPacks\\Creators\\Alleis_Elis\\ItemDetail_Swimmers.json"
+  },
+  {
+    "url": "https://store.mktpl.minecraft-services.net/api/v2.0/layout/pages/MultiItemPage_PersonaSkinSelector%7cSkinPack_1d07796a-ce83-4a26-a13f-5a49b7eb345a",
+    "response": "SkinPacks\\Creators\\Alleis_Elis\\Viewer_Swimmers.json"
+  },
+  {
     "url": "https://store.mktpl.minecraft-services.net/api/v2.0/layout/pages/productId/ee2e819d-323d-4245-b2a5-b679ae961402",
     "response": "SkinPacks\\Creators\\Alleis_Elis\\ItemDetail_VariousGirls.json"
   },

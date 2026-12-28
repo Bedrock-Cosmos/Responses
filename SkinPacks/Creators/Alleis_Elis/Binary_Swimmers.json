@@ -1,0 +1,30 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "Item": {
+      "Id": "1d07796a-ce83-4a26-a13f-5a49b7eb345a",
+      "Contents": [
+        {
+          "Id": "9a31bf40-b812-4ed5-9c85-f02c09d608b7",
+          "Url": "https://cdn.bedrock-cosmos.app/uss/9a31b/Swimmers.zip",
+          "MaxClientVersion": "65535.65535.65535",
+          "MinClientVersion": "1.2.0",
+          "Tags": [],
+          "Type": "skinbinary"
+        }
+      ],
+      "DisplayProperties": {
+        "creatorName": "Alleis Elis",
+        "purchasable": false,
+        "packIdentity": [
+          {
+            "type": "skinpack",
+            "uuid": "9a31bf40-b812-4ed5-9c85-f02c09d608b7",
+            "version": "1.0.0"
+          }
+        ]
+      }
+    }
+  }
+}

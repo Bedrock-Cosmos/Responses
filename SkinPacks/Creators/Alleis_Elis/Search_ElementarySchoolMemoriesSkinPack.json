@@ -1,0 +1,44 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "Count": 1,
+    "Items": [
+      {
+        "Id": "58c6624f-8d64-419a-ba0b-3671162cb4ae",
+        "Type": "bundle",
+        "Title": {
+          "NEUTRAL": "Elementary School Memories Skin Pack",
+          "neutral": "Elementary School Memories Skin Pack"
+        },
+        "Description": {
+          "NEUTRAL": "Relive your memories of elementary school in Japan with this skin pack.",
+          "neutral": "Relive your memories of elementary school in Japan with this skin pack."
+        },
+        "ContentType": "MarketplaceDurableCatalog_V1.2",
+        "Tags": [
+          "58c6624f-8d64-419a-ba0b-3671162cb4ae",
+          "7da9296e-ac6d-432a-9d8c-d610fbcf6304",
+          "skinpack",
+          "has_skinpack",
+          "3P"
+        ],
+        "CreationDate": "2026-12-28T06:16:19Z",
+        "LastModifiedDate": "2026-12-28T06:16:19Z",
+        "DisplayProperties": {
+          "creatorName": "Alleis Elis",
+          "offerId": "58c6624f-8d64-419a-ba0b-3671162cb4ae",
+          "purchasable": false,
+          "packIdentity": [
+            {
+              "type": "skinpack",
+              "uuid": "7da9296e-ac6d-432a-9d8c-d610fbcf6304",
+              "version": "1.0.0"
+            }
+          ]
+        }
+      }
+    ],
+    "ConfigurationName": "DEFAULT"
+  }
+}

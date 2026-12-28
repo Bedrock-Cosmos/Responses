@@ -189,6 +189,18 @@
     "response": "SkinPacks\\Creators\\Alleis_Elis\\Search_AlleisSlopPack.json"
   },
   {
+    "uuid": "7da9296e-ac6d-432a-9d8c-d610fbcf6304",
+    "response": "SkinPacks\\Creators\\Alleis_Elis\\Search_ElementarySchoolMemoriesSkinPack.json"
+  },
+  {
+    "uuid": "a0a1bd2f-416c-41dc-9f28-8f67433c3ae8",
+    "response": "SkinPacks\\Creators\\Alleis_Elis\\Search_HighSchoolSeifukuSkinPack.json"
+  },
+  {
+    "uuid": "9a31bf40-b812-4ed5-9c85-f02c09d608b7",
+    "response": "SkinPacks\\Creators\\Alleis_Elis\\Search_Swimmers.json"
+  },
+  {
     "uuid": "60d6c1f6-ba2c-4086-ae92-bb46f90f3b74",
     "response": "SkinPacks\\Creators\\Alleis_Elis\\Search_VariousGirls.json"
   },

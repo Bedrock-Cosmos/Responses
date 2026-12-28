@@ -1,0 +1,44 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "Count": 1,
+    "Items": [
+      {
+        "Id": "1d07796a-ce83-4a26-a13f-5a49b7eb345a",
+        "Type": "bundle",
+        "Title": {
+          "NEUTRAL": "Swimmers",
+          "neutral": "Swimmers"
+        },
+        "Description": {
+          "NEUTRAL": "This skin pack adds 24 swimmer skins! Win the swimming competition with this skin pack!",
+          "neutral": "This skin pack adds 24 swimmer skins! Win the swimming competition with this skin pack!"
+        },
+        "ContentType": "MarketplaceDurableCatalog_V1.2",
+        "Tags": [
+          "1d07796a-ce83-4a26-a13f-5a49b7eb345a",
+          "9a31bf40-b812-4ed5-9c85-f02c09d608b7",
+          "skinpack",
+          "has_skinpack",
+          "3P"
+        ],
+        "CreationDate": "2026-12-28T06:16:19Z",
+        "LastModifiedDate": "2026-12-28T06:16:19Z",
+        "DisplayProperties": {
+          "creatorName": "Alleis Elis",
+          "offerId": "1d07796a-ce83-4a26-a13f-5a49b7eb345a",
+          "purchasable": false,
+          "packIdentity": [
+            {
+              "type": "skinpack",
+              "uuid": "9a31bf40-b812-4ed5-9c85-f02c09d608b7",
+              "version": "1.0.0"
+            }
+          ]
+        }
+      }
+    ],
+    "ConfigurationName": "DEFAULT"
+  }
+}

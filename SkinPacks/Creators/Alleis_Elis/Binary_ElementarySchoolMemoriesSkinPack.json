@@ -1,0 +1,30 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "Item": {
+      "Id": "58c6624f-8d64-419a-ba0b-3671162cb4ae",
+      "Contents": [
+        {
+          "Id": "7da9296e-ac6d-432a-9d8c-d610fbcf6304",
+          "Url": "https://cdn.bedrock-cosmos.app/uss/7da92/ElementarySchoolMemoriesSkinPack.zip",
+          "MaxClientVersion": "65535.65535.65535",
+          "MinClientVersion": "1.2.0",
+          "Tags": [],
+          "Type": "skinbinary"
+        }
+      ],
+      "DisplayProperties": {
+        "creatorName": "Alleis Elis",
+        "purchasable": false,
+        "packIdentity": [
+          {
+            "type": "skinpack",
+            "uuid": "7da9296e-ac6d-432a-9d8c-d610fbcf6304",
+            "version": "1.0.0"
+          }
+        ]
+      }
+    }
+  }
+}
