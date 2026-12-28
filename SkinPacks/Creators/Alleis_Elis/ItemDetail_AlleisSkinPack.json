@@ -172,7 +172,7 @@
                     {
                       "type": "skinpack",
                       "uuid": "4c7836bf-ea15-46ec-9868-33fe9b455631",
-                      "version": "1.3.9"
+                      "version": "1.4.1"
                     }
                   ],
                   "contents": [],
@@ -315,7 +315,7 @@
                             "packIdentity": {
                               "type": "skinpack",
                               "uuid": "4c7836bf-ea15-46ec-9868-33fe9b455631",
-                              "version": "1.3.9"
+                              "version": "1.4.1"
                             },
                             "type": "skinViewerComp",
                             "$type": "SkinViewerComponent"
@@ -479,7 +479,7 @@
                         "components": [
                           {
                             "text": {
-                              "value": "1.3.9",
+                              "value": "1.4.1",
                               "style": {
                                 "highlightColor": [],
                                 "alignment": "Left",
