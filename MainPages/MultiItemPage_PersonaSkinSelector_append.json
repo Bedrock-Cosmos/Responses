@@ -132,6 +132,153 @@
           }
         },
         {
+          "id": "58c6624f-8d64-419a-ba0b-3671162cb4ae",
+          "contentType": "MarketplaceDurableCatalog_V1.2",
+          "title": "Elementary School Memories Skin Pack",
+          "creatorName": "Alleis Elis",
+          "thumbnail": {
+            "tag": "Thumbnail",
+            "type": "Thumbnail",
+            "url": "https://bedrock-cosmos.app/thumbnails/ElementarySchoolMemoriesSkinPack_thumbnail.jpg",
+            "urlWithResolution": "https://bedrock-cosmos.app/thumbnails/ElementarySchoolMemoriesSkinPack_thumbnail.jpg?width=800&height=450"
+          },
+          "linksToInfo": {
+            "linksTo": "MultiItemPage_PersonaSkinSelector%7cSkinPack_58c6624f-8d64-419a-ba0b-3671162cb4ae",
+            "linkType": "pageId",
+            "displayType": "store_layout.skin_selector_screen",
+            "navigateInPlace": false
+          },
+          "statistics": {
+            "skins": 22,
+            "worlds": 0,
+            "textures": 0,
+            "behaviors": 0,
+            "addOns": 0
+          },
+          "ownership": "Purchased",
+          "packType": "SkinPack",
+          "packIdentity": [
+            {
+              "type": "skinpack",
+              "uuid": "7da9296e-ac6d-432a-9d8c-d610fbcf6304",
+              "version": "1.0.0"
+            }
+          ],
+          "startDate": "2026-12-28T06:16:19Z",
+          "namedLinksToInfoMap": {
+            "dr.expanded_skins": {
+              "linksTo": "MultiItemPage_PersonaSkinSelector%7cSkinPack_58c6624f-8d64-419a-ba0b-3671162cb4ae",
+              "linkType": "pageId",
+              "displayType": "store_layout.skin_selector_screen",
+              "navigateInPlace": false
+            },
+            "dr.see_in_store": {
+              "linksTo": "ItemDetail_58c6624f-8d64-419a-ba0b-3671162cb4ae",
+              "linkType": "pageId",
+              "displayType": "store_layout.store_data_driven_screen",
+              "navigateInPlace": false
+            }
+          }
+        },
+        {
+          "id": "f99ad96c-23f8-4c33-be45-26cdf78ebb58",
+          "contentType": "MarketplaceDurableCatalog_V1.2",
+          "title": "High School Seifuku Skin Pack",
+          "creatorName": "Alleis Elis",
+          "thumbnail": {
+            "tag": "Thumbnail",
+            "type": "Thumbnail",
+            "url": "https://bedrock-cosmos.app/thumbnails/HighSchoolSeifukuSkinPack_thumbnail.jpg",
+            "urlWithResolution": "https://bedrock-cosmos.app/thumbnails/HighSchoolSeifukuSkinPack_thumbnail.jpg?width=800&height=450"
+          },
+          "linksToInfo": {
+            "linksTo": "MultiItemPage_PersonaSkinSelector%7cSkinPack_f99ad96c-23f8-4c33-be45-26cdf78ebb58",
+            "linkType": "pageId",
+            "displayType": "store_layout.skin_selector_screen",
+            "navigateInPlace": false
+          },
+          "statistics": {
+            "skins": 12,
+            "worlds": 0,
+            "textures": 0,
+            "behaviors": 0,
+            "addOns": 0
+          },
+          "ownership": "Purchased",
+          "packType": "SkinPack",
+          "packIdentity": [
+            {
+              "type": "skinpack",
+              "uuid": "a0a1bd2f-416c-41dc-9f28-8f67433c3ae8",
+              "version": "1.0.0"
+            }
+          ],
+          "startDate": "2026-12-28T06:16:19Z",
+          "namedLinksToInfoMap": {
+            "dr.expanded_skins": {
+              "linksTo": "MultiItemPage_PersonaSkinSelector%7cSkinPack_f99ad96c-23f8-4c33-be45-26cdf78ebb58",
+              "linkType": "pageId",
+              "displayType": "store_layout.skin_selector_screen",
+              "navigateInPlace": false
+            },
+            "dr.see_in_store": {
+              "linksTo": "ItemDetail_f99ad96c-23f8-4c33-be45-26cdf78ebb58",
+              "linkType": "pageId",
+              "displayType": "store_layout.store_data_driven_screen",
+              "navigateInPlace": false
+            }
+          }
+        },
+        {
+          "id": "1d07796a-ce83-4a26-a13f-5a49b7eb345a",
+          "contentType": "MarketplaceDurableCatalog_V1.2",
+          "title": "Swimmers",
+          "creatorName": "Alleis Elis",
+          "thumbnail": {
+            "tag": "Thumbnail",
+            "type": "Thumbnail",
+            "url": "https://bedrock-cosmos.app/thumbnails/Swimmers_thumbnail.jpg",
+            "urlWithResolution": "https://bedrock-cosmos.app/thumbnails/Swimmers_thumbnail.jpg?width=800&height=450"
+          },
+          "linksToInfo": {
+            "linksTo": "MultiItemPage_PersonaSkinSelector%7cSkinPack_1d07796a-ce83-4a26-a13f-5a49b7eb345a",
+            "linkType": "pageId",
+            "displayType": "store_layout.skin_selector_screen",
+            "navigateInPlace": false
+          },
+          "statistics": {
+            "skins": 24,
+            "worlds": 0,
+            "textures": 0,
+            "behaviors": 0,
+            "addOns": 0
+          },
+          "ownership": "Purchased",
+          "packType": "SkinPack",
+          "packIdentity": [
+            {
+              "type": "skinpack",
+              "uuid": "9a31bf40-b812-4ed5-9c85-f02c09d608b7",
+              "version": "1.0.0"
+            }
+          ],
+          "startDate": "2026-12-28T06:16:19Z",
+          "namedLinksToInfoMap": {
+            "dr.expanded_skins": {
+              "linksTo": "MultiItemPage_PersonaSkinSelector%7cSkinPack_1d07796a-ce83-4a26-a13f-5a49b7eb345a",
+              "linkType": "pageId",
+              "displayType": "store_layout.skin_selector_screen",
+              "navigateInPlace": false
+            },
+            "dr.see_in_store": {
+              "linksTo": "ItemDetail_1d07796a-ce83-4a26-a13f-5a49b7eb345a",
+              "linkType": "pageId",
+              "displayType": "store_layout.store_data_driven_screen",
+              "navigateInPlace": false
+            }
+          }
+        },
+        {
           "id": "ee2e819d-323d-4245-b2a5-b679ae961402",
           "contentType": "MarketplaceDurableCatalog_V1.2",
           "title": "Various Girls",
