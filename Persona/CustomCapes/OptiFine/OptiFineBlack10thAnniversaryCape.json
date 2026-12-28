@@ -1,0 +1,30 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "Item": {
+      "Id": "b629efec-8543-4e6d-be51-b6dee15010cb",
+      "Contents": [
+        {
+          "Id": "7b29b11d-c190-4d92-b0a0-84c80cfdae78",
+          "Url": "https://capes.bedrock-cosmos.app/zips/CustomCapes/OptiFine/OptiFineBlack10thAnniversaryCape.zip",
+          "MaxClientVersion": "65535.65535.65535",
+          "MinClientVersion": "1.16.0",
+          "Type": "personabinary"
+        }
+      ],
+      "DisplayProperties": {
+        "creatorName": "OptiFine",
+        "originalCreatorId": "9926cc22-2eb0-4bd4-a39d-76c8082a1c58",
+        "purchasable": true,
+        "packIdentity": [
+          {
+            "type": "persona_piece",
+            "uuid": "96025c63-d95a-47a0-b776-5a63ce88e0c4",
+            "version": "1.0.0"
+          }
+        ]
+      }
+    }
+  }
+}

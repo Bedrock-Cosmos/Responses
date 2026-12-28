@@ -1,0 +1,30 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "Item": {
+      "Id": "5205391b-a6cf-4fec-8e48-eaa1bffb1d49",
+      "Contents": [
+        {
+          "Id": "15808082-8fa4-4b0a-83f3-de9059d638cd",
+          "Url": "https://capes.bedrock-cosmos.app/zips/CustomCapes/OptiFine/OptiFineYellowCape.zip",
+          "MaxClientVersion": "65535.65535.65535",
+          "MinClientVersion": "1.16.0",
+          "Type": "personabinary"
+        }
+      ],
+      "DisplayProperties": {
+        "creatorName": "OptiFine",
+        "originalCreatorId": "9926cc22-2eb0-4bd4-a39d-76c8082a1c58",
+        "purchasable": true,
+        "packIdentity": [
+          {
+            "type": "persona_piece",
+            "uuid": "ab808ed8-bd8a-4d67-92a3-efbb34af4ead",
+            "version": "1.0.0"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "Item": {
+      "Id": "63e21db9-4165-418c-88b5-992b6435290c",
+      "Contents": [
+        {
+          "Id": "7b9b8db8-860a-408e-b503-4d2d64179da2",
+          "Url": "https://capes.bedrock-cosmos.app/zips/CustomCapes/OptiFine/OptiFinePinkCape.zip",
+          "MaxClientVersion": "65535.65535.65535",
+          "MinClientVersion": "1.16.0",
+          "Type": "personabinary"
+        }
+      ],
+      "DisplayProperties": {
+        "creatorName": "OptiFine",
+        "originalCreatorId": "9926cc22-2eb0-4bd4-a39d-76c8082a1c58",
+        "purchasable": true,
+        "packIdentity": [
+          {
+            "type": "persona_piece",
+            "uuid": "c56fffae-786d-475f-ab9f-d7eda37b350a",
+            "version": "1.0.0"
+          }
+        ]
+      }
+    }
+  }
+}

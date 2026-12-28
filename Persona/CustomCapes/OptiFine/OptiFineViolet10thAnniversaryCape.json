@@ -1,0 +1,30 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "Item": {
+      "Id": "59dcd575-48d4-4764-8a5a-1ee21fd0955a",
+      "Contents": [
+        {
+          "Id": "e5ff8c0f-506b-4024-88ae-18ce41e7e574",
+          "Url": "https://capes.bedrock-cosmos.app/zips/CustomCapes/OptiFine/OptiFineViolet10thAnniversaryCape.zip",
+          "MaxClientVersion": "65535.65535.65535",
+          "MinClientVersion": "1.16.0",
+          "Type": "personabinary"
+        }
+      ],
+      "DisplayProperties": {
+        "creatorName": "OptiFine",
+        "originalCreatorId": "9926cc22-2eb0-4bd4-a39d-76c8082a1c58",
+        "purchasable": true,
+        "packIdentity": [
+          {
+            "type": "persona_piece",
+            "uuid": "980ab736-4c85-482f-9c7b-f7df1fa21940",
+            "version": "1.0.0"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "Item": {
+      "Id": "f2ea1890-a3b4-49bb-b18d-46aa2d206915",
+      "Contents": [
+        {
+          "Id": "245644bb-263a-458a-b774-12c9c9335f7a",
+          "Url": "https://capes.bedrock-cosmos.app/zips/CustomCapes/OptiFine/OptiFineRedCape.zip",
+          "MaxClientVersion": "65535.65535.65535",
+          "MinClientVersion": "1.16.0",
+          "Type": "personabinary"
+        }
+      ],
+      "DisplayProperties": {
+        "creatorName": "OptiFine",
+        "originalCreatorId": "9926cc22-2eb0-4bd4-a39d-76c8082a1c58",
+        "purchasable": true,
+        "packIdentity": [
+          {
+            "type": "persona_piece",
+            "uuid": "fa804833-20b5-457b-93db-e297ed8762b1",
+            "version": "1.0.0"
+          }
+        ]
+      }
+    }
+  }
+}

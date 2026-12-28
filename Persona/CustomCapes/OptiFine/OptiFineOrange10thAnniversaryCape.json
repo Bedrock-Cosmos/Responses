@@ -1,0 +1,30 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "Item": {
+      "Id": "76e84f11-e946-40c8-9c16-c545ee99473c",
+      "Contents": [
+        {
+          "Id": "203bf1f4-2c6a-4ca5-97b4-c9c2112d6a1c",
+          "Url": "https://capes.bedrock-cosmos.app/zips/CustomCapes/OptiFine/OptiFineOrange10thAnniversaryCape.zip",
+          "MaxClientVersion": "65535.65535.65535",
+          "MinClientVersion": "1.16.0",
+          "Type": "personabinary"
+        }
+      ],
+      "DisplayProperties": {
+        "creatorName": "OptiFine",
+        "originalCreatorId": "9926cc22-2eb0-4bd4-a39d-76c8082a1c58",
+        "purchasable": true,
+        "packIdentity": [
+          {
+            "type": "persona_piece",
+            "uuid": "04525df0-94b8-464a-8a60-df258b88d449",
+            "version": "1.0.0"
+          }
+        ]
+      }
+    }
+  }
+}

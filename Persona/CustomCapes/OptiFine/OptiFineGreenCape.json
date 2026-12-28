@@ -1,0 +1,30 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "Item": {
+      "Id": "68fbdc9a-e0d1-43d7-a42b-641188231083",
+      "Contents": [
+        {
+          "Id": "6c324a44-9bde-4214-b44c-efb5c1321a65",
+          "Url": "https://capes.bedrock-cosmos.app/zips/CustomCapes/OptiFine/OptiFineGreenCape.zip",
+          "MaxClientVersion": "65535.65535.65535",
+          "MinClientVersion": "1.16.0",
+          "Type": "personabinary"
+        }
+      ],
+      "DisplayProperties": {
+        "creatorName": "OptiFine",
+        "originalCreatorId": "9926cc22-2eb0-4bd4-a39d-76c8082a1c58",
+        "purchasable": true,
+        "packIdentity": [
+          {
+            "type": "persona_piece",
+            "uuid": "a05cd629-d366-4e44-bd75-6d367f673091",
+            "version": "1.0.0"
+          }
+        ]
+      }
+    }
+  }
+}

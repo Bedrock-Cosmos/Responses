@@ -1,0 +1,30 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "Item": {
+      "Id": "f24491f4-2a6d-4b62-8e8f-280a81da5acd",
+      "Contents": [
+        {
+          "Id": "37e4679b-0700-4e49-8f77-f34dc35749fa",
+          "Url": "https://capes.bedrock-cosmos.app/zips/CustomCapes/OptiFine/OptiFineTealCape.zip",
+          "MaxClientVersion": "65535.65535.65535",
+          "MinClientVersion": "1.16.0",
+          "Type": "personabinary"
+        }
+      ],
+      "DisplayProperties": {
+        "creatorName": "OptiFine",
+        "originalCreatorId": "9926cc22-2eb0-4bd4-a39d-76c8082a1c58",
+        "purchasable": true,
+        "packIdentity": [
+          {
+            "type": "persona_piece",
+            "uuid": "15cd02cd-428a-413c-8fc9-15706e1a71cb",
+            "version": "1.0.0"
+          }
+        ]
+      }
+    }
+  }
+}

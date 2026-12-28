@@ -1,0 +1,30 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "Item": {
+      "Id": "6c3259ca-2b30-47f6-ba1a-9edae858cd17",
+      "Contents": [
+        {
+          "Id": "5532cb96-e4d5-4195-85fa-cb06c817aca1",
+          "Url": "https://capes.bedrock-cosmos.app/zips/CustomCapes/OptiFine/OptiFineWhiteCape.zip",
+          "MaxClientVersion": "65535.65535.65535",
+          "MinClientVersion": "1.16.0",
+          "Type": "personabinary"
+        }
+      ],
+      "DisplayProperties": {
+        "creatorName": "OptiFine",
+        "originalCreatorId": "9926cc22-2eb0-4bd4-a39d-76c8082a1c58",
+        "purchasable": true,
+        "packIdentity": [
+          {
+            "type": "persona_piece",
+            "uuid": "ae39d2c9-945b-4a37-ae21-b990aa6c0233",
+            "version": "1.0.0"
+          }
+        ]
+      }
+    }
+  }
+}

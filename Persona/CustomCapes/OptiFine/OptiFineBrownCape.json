@@ -1,0 +1,30 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "Item": {
+      "Id": "03bfef4e-7bca-456d-91a9-b34362089400",
+      "Contents": [
+        {
+          "Id": "ba1ae48b-6bb9-43d6-b9e7-d3239f1d3c8b",
+          "Url": "https://capes.bedrock-cosmos.app/zips/CustomCapes/OptiFine/OptiFineBrownCape.zip",
+          "MaxClientVersion": "65535.65535.65535",
+          "MinClientVersion": "1.16.0",
+          "Type": "personabinary"
+        }
+      ],
+      "DisplayProperties": {
+        "creatorName": "OptiFine",
+        "originalCreatorId": "9926cc22-2eb0-4bd4-a39d-76c8082a1c58",
+        "purchasable": true,
+        "packIdentity": [
+          {
+            "type": "persona_piece",
+            "uuid": "611d367a-ff2a-4a88-a76e-31df362cfbd4",
+            "version": "1.0.0"
+          }
+        ]
+      }
+    }
+  }
+}

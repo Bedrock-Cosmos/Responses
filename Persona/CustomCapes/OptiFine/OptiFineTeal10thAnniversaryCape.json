@@ -1,0 +1,30 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "Item": {
+      "Id": "26883556-12b9-40b6-bea7-44e3f50944fb",
+      "Contents": [
+        {
+          "Id": "a78ddeee-9356-45e4-afbf-17472346e1bc",
+          "Url": "https://capes.bedrock-cosmos.app/zips/CustomCapes/OptiFine/OptiFineTeal10thAnniversaryCape.zip",
+          "MaxClientVersion": "65535.65535.65535",
+          "MinClientVersion": "1.16.0",
+          "Type": "personabinary"
+        }
+      ],
+      "DisplayProperties": {
+        "creatorName": "OptiFine",
+        "originalCreatorId": "9926cc22-2eb0-4bd4-a39d-76c8082a1c58",
+        "purchasable": true,
+        "packIdentity": [
+          {
+            "type": "persona_piece",
+            "uuid": "40d362ec-12b0-48dd-aae4-2550ec9d7b65",
+            "version": "1.0.0"
+          }
+        ]
+      }
+    }
+  }
+}

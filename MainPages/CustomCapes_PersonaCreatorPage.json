@@ -1902,6 +1902,1302 @@
                     }
                   },
                   {
+                    "id": "4ddcaa1e-95e6-40cc-9aeb-317dd577ae61",
+                    "contentType": "PersonaDurable",
+                    "title": "OptiFine (Black) Cape",
+                    "creatorName": "OptiFine",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/CustomCapes/OptiFine/OptiFineBlackCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/CustomCapes/OptiFine/OptiFineBlackCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "common",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "c0a45901-94c6-41cb-ba32-616878f849f1",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-12-28T05:22:40Z",
+                    "linksToInfo": {
+                      "linksTo": "PersonaCreatorPage_master_player_account!OptiFine",
+                      "linkType": "external",
+                      "displayType": "store_layout.character_creator_screen",
+                      "screenTitle": {
+                        "value": "OptiFine",
+                        "replacements": []
+                      },
+                      "navigateInPlace": false
+                    },
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!OptiFine",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "screenTitle": {
+                          "value": "OptiFine",
+                          "replacements": []
+                        },
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
+                    "id": "b629efec-8543-4e6d-be51-b6dee15010cb",
+                    "contentType": "PersonaDurable",
+                    "title": "OptiFine (Black 10th Anniversary) Cape",
+                    "creatorName": "OptiFine",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/CustomCapes/OptiFine/OptiFineBlack10thAnniversaryCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/CustomCapes/OptiFine/OptiFineBlack10thAnniversaryCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "common",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "96025c63-d95a-47a0-b776-5a63ce88e0c4",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-12-28T05:22:41Z",
+                    "linksToInfo": {
+                      "linksTo": "PersonaCreatorPage_master_player_account!OptiFine",
+                      "linkType": "external",
+                      "displayType": "store_layout.character_creator_screen",
+                      "screenTitle": {
+                        "value": "OptiFine",
+                        "replacements": []
+                      },
+                      "navigateInPlace": false
+                    },
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!OptiFine",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "screenTitle": {
+                          "value": "OptiFine",
+                          "replacements": []
+                        },
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
+                    "id": "6e9ad2b8-8404-419d-9a88-efea72cd0d4a",
+                    "contentType": "PersonaDurable",
+                    "title": "OptiFine (Blue) Cape",
+                    "creatorName": "OptiFine",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/CustomCapes/OptiFine/OptiFineBlueCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/CustomCapes/OptiFine/OptiFineBlueCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "common",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "5aaeecfd-8cc9-4606-ae28-d1afcf4063cb",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-12-28T05:22:42Z",
+                    "linksToInfo": {
+                      "linksTo": "PersonaCreatorPage_master_player_account!OptiFine",
+                      "linkType": "external",
+                      "displayType": "store_layout.character_creator_screen",
+                      "screenTitle": {
+                        "value": "OptiFine",
+                        "replacements": []
+                      },
+                      "navigateInPlace": false
+                    },
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!OptiFine",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "screenTitle": {
+                          "value": "OptiFine",
+                          "replacements": []
+                        },
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
+                    "id": "8e242a52-ad66-4c26-8eb3-9de6c6b501de",
+                    "contentType": "PersonaDurable",
+                    "title": "OptiFine (Blue 10th Anniversary) Cape",
+                    "creatorName": "OptiFine",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/CustomCapes/OptiFine/OptiFineBlue10thAnniversaryCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/CustomCapes/OptiFine/OptiFineBlue10thAnniversaryCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "common",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "dc9758c3-9652-4f73-bacf-0eef5d213c5c",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-12-28T05:22:43Z",
+                    "linksToInfo": {
+                      "linksTo": "PersonaCreatorPage_master_player_account!OptiFine",
+                      "linkType": "external",
+                      "displayType": "store_layout.character_creator_screen",
+                      "screenTitle": {
+                        "value": "OptiFine",
+                        "replacements": []
+                      },
+                      "navigateInPlace": false
+                    },
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!OptiFine",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "screenTitle": {
+                          "value": "OptiFine",
+                          "replacements": []
+                        },
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
+                    "id": "03bfef4e-7bca-456d-91a9-b34362089400",
+                    "contentType": "PersonaDurable",
+                    "title": "OptiFine (Brown) Cape",
+                    "creatorName": "OptiFine",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/CustomCapes/OptiFine/OptiFineBrownCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/CustomCapes/OptiFine/OptiFineBrownCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "common",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "611d367a-ff2a-4a88-a76e-31df362cfbd4",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-12-28T05:22:44Z",
+                    "linksToInfo": {
+                      "linksTo": "PersonaCreatorPage_master_player_account!OptiFine",
+                      "linkType": "external",
+                      "displayType": "store_layout.character_creator_screen",
+                      "screenTitle": {
+                        "value": "OptiFine",
+                        "replacements": []
+                      },
+                      "navigateInPlace": false
+                    },
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!OptiFine",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "screenTitle": {
+                          "value": "OptiFine",
+                          "replacements": []
+                        },
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
+                    "id": "bc61f076-80b2-44af-9d4a-25c1866b0af3",
+                    "contentType": "PersonaDurable",
+                    "title": "OptiFine (Brown 10th Anniversary) Cape",
+                    "creatorName": "OptiFine",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/CustomCapes/OptiFine/OptiFineBrown10thAnniversaryCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/CustomCapes/OptiFine/OptiFineBrown10thAnniversaryCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "common",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "ad95d63c-a9c7-402c-a28e-dec1320d77f8",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-12-28T05:22:46Z",
+                    "linksToInfo": {
+                      "linksTo": "PersonaCreatorPage_master_player_account!OptiFine",
+                      "linkType": "external",
+                      "displayType": "store_layout.character_creator_screen",
+                      "screenTitle": {
+                        "value": "OptiFine",
+                        "replacements": []
+                      },
+                      "navigateInPlace": false
+                    },
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!OptiFine",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "screenTitle": {
+                          "value": "OptiFine",
+                          "replacements": []
+                        },
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
+                    "id": "3d957201-98c4-4bc7-afa0-090cea3ab990",
+                    "contentType": "PersonaDurable",
+                    "title": "OptiFine (Gray) Cape",
+                    "creatorName": "OptiFine",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/CustomCapes/OptiFine/OptiFineGrayCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/CustomCapes/OptiFine/OptiFineGrayCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "common",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "b5ce1e1d-81ea-456b-8538-7fd0e51f9a98",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-12-28T05:22:47Z",
+                    "linksToInfo": {
+                      "linksTo": "PersonaCreatorPage_master_player_account!OptiFine",
+                      "linkType": "external",
+                      "displayType": "store_layout.character_creator_screen",
+                      "screenTitle": {
+                        "value": "OptiFine",
+                        "replacements": []
+                      },
+                      "navigateInPlace": false
+                    },
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!OptiFine",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "screenTitle": {
+                          "value": "OptiFine",
+                          "replacements": []
+                        },
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
+                    "id": "fc8078cd-15d0-4c75-8f69-d3e4b43fee0b",
+                    "contentType": "PersonaDurable",
+                    "title": "OptiFine (Gray 10th Anniversary) Cape",
+                    "creatorName": "OptiFine",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/CustomCapes/OptiFine/OptiFineGray10thAnniversaryCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/CustomCapes/OptiFine/OptiFineGray10thAnniversaryCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "common",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "413a9e3f-2269-48fb-b117-f200ef55789b",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-12-28T05:22:48Z",
+                    "linksToInfo": {
+                      "linksTo": "PersonaCreatorPage_master_player_account!OptiFine",
+                      "linkType": "external",
+                      "displayType": "store_layout.character_creator_screen",
+                      "screenTitle": {
+                        "value": "OptiFine",
+                        "replacements": []
+                      },
+                      "navigateInPlace": false
+                    },
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!OptiFine",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "screenTitle": {
+                          "value": "OptiFine",
+                          "replacements": []
+                        },
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
+                    "id": "68fbdc9a-e0d1-43d7-a42b-641188231083",
+                    "contentType": "PersonaDurable",
+                    "title": "OptiFine (Green) Cape",
+                    "creatorName": "OptiFine",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/CustomCapes/OptiFine/OptiFineGreenCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/CustomCapes/OptiFine/OptiFineGreenCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "common",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "a05cd629-d366-4e44-bd75-6d367f673091",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-12-28T05:22:50Z",
+                    "linksToInfo": {
+                      "linksTo": "PersonaCreatorPage_master_player_account!OptiFine",
+                      "linkType": "external",
+                      "displayType": "store_layout.character_creator_screen",
+                      "screenTitle": {
+                        "value": "OptiFine",
+                        "replacements": []
+                      },
+                      "navigateInPlace": false
+                    },
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!OptiFine",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "screenTitle": {
+                          "value": "OptiFine",
+                          "replacements": []
+                        },
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
+                    "id": "60240169-bb46-468f-8619-e0dd19adaace",
+                    "contentType": "PersonaDurable",
+                    "title": "OptiFine (Green 10th Anniversary) Cape",
+                    "creatorName": "OptiFine",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/CustomCapes/OptiFine/OptiFineGreen10thAnniversaryCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/CustomCapes/OptiFine/OptiFineGreen10thAnniversaryCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "common",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "d1261e40-3c3c-4eed-88e1-cf402e991e69",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-12-28T05:22:51Z",
+                    "linksToInfo": {
+                      "linksTo": "PersonaCreatorPage_master_player_account!OptiFine",
+                      "linkType": "external",
+                      "displayType": "store_layout.character_creator_screen",
+                      "screenTitle": {
+                        "value": "OptiFine",
+                        "replacements": []
+                      },
+                      "navigateInPlace": false
+                    },
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!OptiFine",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "screenTitle": {
+                          "value": "OptiFine",
+                          "replacements": []
+                        },
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
+                    "id": "9c1deac7-2718-4521-8e3b-3f55206ef85a",
+                    "contentType": "PersonaDurable",
+                    "title": "OptiFine (Orange) Cape",
+                    "creatorName": "OptiFine",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/CustomCapes/OptiFine/OptiFineOrangeCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/CustomCapes/OptiFine/OptiFineOrangeCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "common",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "2e12a2a5-9564-400a-9a6e-3f2a371326f3",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-12-28T05:22:52Z",
+                    "linksToInfo": {
+                      "linksTo": "PersonaCreatorPage_master_player_account!OptiFine",
+                      "linkType": "external",
+                      "displayType": "store_layout.character_creator_screen",
+                      "screenTitle": {
+                        "value": "OptiFine",
+                        "replacements": []
+                      },
+                      "navigateInPlace": false
+                    },
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!OptiFine",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "screenTitle": {
+                          "value": "OptiFine",
+                          "replacements": []
+                        },
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
+                    "id": "76e84f11-e946-40c8-9c16-c545ee99473c",
+                    "contentType": "PersonaDurable",
+                    "title": "OptiFine (Orange 10th Anniversary) Cape",
+                    "creatorName": "OptiFine",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/CustomCapes/OptiFine/OptiFineOrange10thAnniversaryCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/CustomCapes/OptiFine/OptiFineOrange10thAnniversaryCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "common",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "04525df0-94b8-464a-8a60-df258b88d449",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-12-28T05:22:54Z",
+                    "linksToInfo": {
+                      "linksTo": "PersonaCreatorPage_master_player_account!OptiFine",
+                      "linkType": "external",
+                      "displayType": "store_layout.character_creator_screen",
+                      "screenTitle": {
+                        "value": "OptiFine",
+                        "replacements": []
+                      },
+                      "navigateInPlace": false
+                    },
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!OptiFine",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "screenTitle": {
+                          "value": "OptiFine",
+                          "replacements": []
+                        },
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
+                    "id": "63e21db9-4165-418c-88b5-992b6435290c",
+                    "contentType": "PersonaDurable",
+                    "title": "OptiFine (Pink) Cape",
+                    "creatorName": "OptiFine",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/CustomCapes/OptiFine/OptiFinePinkCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/CustomCapes/OptiFine/OptiFinePinkCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "common",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "c56fffae-786d-475f-ab9f-d7eda37b350a",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-12-28T05:22:55Z",
+                    "linksToInfo": {
+                      "linksTo": "PersonaCreatorPage_master_player_account!OptiFine",
+                      "linkType": "external",
+                      "displayType": "store_layout.character_creator_screen",
+                      "screenTitle": {
+                        "value": "OptiFine",
+                        "replacements": []
+                      },
+                      "navigateInPlace": false
+                    },
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!OptiFine",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "screenTitle": {
+                          "value": "OptiFine",
+                          "replacements": []
+                        },
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
+                    "id": "86d1e1b4-bca1-4168-939c-62a3557ee8ca",
+                    "contentType": "PersonaDurable",
+                    "title": "OptiFine (Pink 10th Anniversary) Cape",
+                    "creatorName": "OptiFine",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/CustomCapes/OptiFine/OptiFinePink10thAnniversaryCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/CustomCapes/OptiFine/OptiFinePink10thAnniversaryCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "common",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "3b490a1a-d7e4-4771-8c38-c1e5fb83a573",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-12-28T05:22:56Z",
+                    "linksToInfo": {
+                      "linksTo": "PersonaCreatorPage_master_player_account!OptiFine",
+                      "linkType": "external",
+                      "displayType": "store_layout.character_creator_screen",
+                      "screenTitle": {
+                        "value": "OptiFine",
+                        "replacements": []
+                      },
+                      "navigateInPlace": false
+                    },
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!OptiFine",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "screenTitle": {
+                          "value": "OptiFine",
+                          "replacements": []
+                        },
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
+                    "id": "f2ea1890-a3b4-49bb-b18d-46aa2d206915",
+                    "contentType": "PersonaDurable",
+                    "title": "OptiFine (Red) Cape",
+                    "creatorName": "OptiFine",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/CustomCapes/OptiFine/OptiFineRedCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/CustomCapes/OptiFine/OptiFineRedCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "common",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "fa804833-20b5-457b-93db-e297ed8762b1",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-12-28T05:22:58Z",
+                    "linksToInfo": {
+                      "linksTo": "PersonaCreatorPage_master_player_account!OptiFine",
+                      "linkType": "external",
+                      "displayType": "store_layout.character_creator_screen",
+                      "screenTitle": {
+                        "value": "OptiFine",
+                        "replacements": []
+                      },
+                      "navigateInPlace": false
+                    },
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!OptiFine",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "screenTitle": {
+                          "value": "OptiFine",
+                          "replacements": []
+                        },
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
+                    "id": "05159c63-c25b-40ce-a5e4-0f1901e6f7ef",
+                    "contentType": "PersonaDurable",
+                    "title": "OptiFine (Red 10th Anniversary) Cape",
+                    "creatorName": "OptiFine",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/CustomCapes/OptiFine/OptiFineRed10thAnniversaryCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/CustomCapes/OptiFine/OptiFineRed10thAnniversaryCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "common",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "26e05078-f326-4ca5-aa64-dd4e14dabe95",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-12-28T05:22:59Z",
+                    "linksToInfo": {
+                      "linksTo": "PersonaCreatorPage_master_player_account!OptiFine",
+                      "linkType": "external",
+                      "displayType": "store_layout.character_creator_screen",
+                      "screenTitle": {
+                        "value": "OptiFine",
+                        "replacements": []
+                      },
+                      "navigateInPlace": false
+                    },
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!OptiFine",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "screenTitle": {
+                          "value": "OptiFine",
+                          "replacements": []
+                        },
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
+                    "id": "f24491f4-2a6d-4b62-8e8f-280a81da5acd",
+                    "contentType": "PersonaDurable",
+                    "title": "OptiFine (Teal) Cape",
+                    "creatorName": "OptiFine",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/CustomCapes/OptiFine/OptiFineTealCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/CustomCapes/OptiFine/OptiFineTealCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "common",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "15cd02cd-428a-413c-8fc9-15706e1a71cb",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-12-28T05:23:00Z",
+                    "linksToInfo": {
+                      "linksTo": "PersonaCreatorPage_master_player_account!OptiFine",
+                      "linkType": "external",
+                      "displayType": "store_layout.character_creator_screen",
+                      "screenTitle": {
+                        "value": "OptiFine",
+                        "replacements": []
+                      },
+                      "navigateInPlace": false
+                    },
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!OptiFine",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "screenTitle": {
+                          "value": "OptiFine",
+                          "replacements": []
+                        },
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
+                    "id": "26883556-12b9-40b6-bea7-44e3f50944fb",
+                    "contentType": "PersonaDurable",
+                    "title": "OptiFine (Teal 10th Anniversary) Cape",
+                    "creatorName": "OptiFine",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/CustomCapes/OptiFine/OptiFineTeal10thAnniversaryCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/CustomCapes/OptiFine/OptiFineTeal10thAnniversaryCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "common",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "40d362ec-12b0-48dd-aae4-2550ec9d7b65",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-12-28T05:23:02Z",
+                    "linksToInfo": {
+                      "linksTo": "PersonaCreatorPage_master_player_account!OptiFine",
+                      "linkType": "external",
+                      "displayType": "store_layout.character_creator_screen",
+                      "screenTitle": {
+                        "value": "OptiFine",
+                        "replacements": []
+                      },
+                      "navigateInPlace": false
+                    },
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!OptiFine",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "screenTitle": {
+                          "value": "OptiFine",
+                          "replacements": []
+                        },
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
+                    "id": "e0374d32-9129-4f5d-84b4-5c3764722d02",
+                    "contentType": "PersonaDurable",
+                    "title": "OptiFine (Violet) Cape",
+                    "creatorName": "OptiFine",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/CustomCapes/OptiFine/OptiFineVioletCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/CustomCapes/OptiFine/OptiFineVioletCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "common",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "417d489b-c030-4483-998f-84e6931bccbe",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-12-28T05:23:03Z",
+                    "linksToInfo": {
+                      "linksTo": "PersonaCreatorPage_master_player_account!OptiFine",
+                      "linkType": "external",
+                      "displayType": "store_layout.character_creator_screen",
+                      "screenTitle": {
+                        "value": "OptiFine",
+                        "replacements": []
+                      },
+                      "navigateInPlace": false
+                    },
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!OptiFine",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "screenTitle": {
+                          "value": "OptiFine",
+                          "replacements": []
+                        },
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
+                    "id": "59dcd575-48d4-4764-8a5a-1ee21fd0955a",
+                    "contentType": "PersonaDurable",
+                    "title": "OptiFine (Violet 10th Anniversary) Cape",
+                    "creatorName": "OptiFine",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/CustomCapes/OptiFine/OptiFineViolet10thAnniversaryCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/CustomCapes/OptiFine/OptiFineViolet10thAnniversaryCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "common",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "980ab736-4c85-482f-9c7b-f7df1fa21940",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-12-28T05:23:04Z",
+                    "linksToInfo": {
+                      "linksTo": "PersonaCreatorPage_master_player_account!OptiFine",
+                      "linkType": "external",
+                      "displayType": "store_layout.character_creator_screen",
+                      "screenTitle": {
+                        "value": "OptiFine",
+                        "replacements": []
+                      },
+                      "navigateInPlace": false
+                    },
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!OptiFine",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "screenTitle": {
+                          "value": "OptiFine",
+                          "replacements": []
+                        },
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
+                    "id": "6c3259ca-2b30-47f6-ba1a-9edae858cd17",
+                    "contentType": "PersonaDurable",
+                    "title": "OptiFine (White) Cape",
+                    "creatorName": "OptiFine",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/CustomCapes/OptiFine/OptiFineWhiteCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/CustomCapes/OptiFine/OptiFineWhiteCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "common",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "ae39d2c9-945b-4a37-ae21-b990aa6c0233",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-12-28T05:23:06Z",
+                    "linksToInfo": {
+                      "linksTo": "PersonaCreatorPage_master_player_account!OptiFine",
+                      "linkType": "external",
+                      "displayType": "store_layout.character_creator_screen",
+                      "screenTitle": {
+                        "value": "OptiFine",
+                        "replacements": []
+                      },
+                      "navigateInPlace": false
+                    },
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!OptiFine",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "screenTitle": {
+                          "value": "OptiFine",
+                          "replacements": []
+                        },
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
+                    "id": "d2fa9a39-1580-4cbe-8a08-4c5237992e3d",
+                    "contentType": "PersonaDurable",
+                    "title": "OptiFine (White 10th Anniversary) Cape",
+                    "creatorName": "OptiFine",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/CustomCapes/OptiFine/OptiFineWhite10thAnniversaryCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/CustomCapes/OptiFine/OptiFineWhite10thAnniversaryCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "common",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "23955b18-f9dd-40b6-9333-1d0de42231f7",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-12-28T05:23:07Z",
+                    "linksToInfo": {
+                      "linksTo": "PersonaCreatorPage_master_player_account!OptiFine",
+                      "linkType": "external",
+                      "displayType": "store_layout.character_creator_screen",
+                      "screenTitle": {
+                        "value": "OptiFine",
+                        "replacements": []
+                      },
+                      "navigateInPlace": false
+                    },
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!OptiFine",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "screenTitle": {
+                          "value": "OptiFine",
+                          "replacements": []
+                        },
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
+                    "id": "5205391b-a6cf-4fec-8e48-eaa1bffb1d49",
+                    "contentType": "PersonaDurable",
+                    "title": "OptiFine (Yellow) Cape",
+                    "creatorName": "OptiFine",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/CustomCapes/OptiFine/OptiFineYellowCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/CustomCapes/OptiFine/OptiFineYellowCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "common",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "ab808ed8-bd8a-4d67-92a3-efbb34af4ead",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-12-28T05:23:08Z",
+                    "linksToInfo": {
+                      "linksTo": "PersonaCreatorPage_master_player_account!OptiFine",
+                      "linkType": "external",
+                      "displayType": "store_layout.character_creator_screen",
+                      "screenTitle": {
+                        "value": "OptiFine",
+                        "replacements": []
+                      },
+                      "navigateInPlace": false
+                    },
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!OptiFine",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "screenTitle": {
+                          "value": "OptiFine",
+                          "replacements": []
+                        },
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
+                    "id": "e3ab616f-6673-492d-86d5-8a89ece89d02",
+                    "contentType": "PersonaDurable",
+                    "title": "OptiFine (Yellow 10th Anniversary) Cape",
+                    "creatorName": "OptiFine",
+                    "thumbnail": {
+                      "tag": "Thumbnail",
+                      "type": "Thumbnail",
+                      "url": "https://capes.bedrock-cosmos.app/icons/CustomCapes/OptiFine/OptiFineYellow10thAnniversaryCape.png",
+                      "urlWithResolution": "https://capes.bedrock-cosmos.app/icons/CustomCapes/OptiFine/OptiFineYellow10thAnniversaryCape.png"
+                    },
+                    "price": {
+                      "listPrice": 0,
+                      "realmsInfo": {
+                        "inRealmsPlus": false
+                      },
+                      "currencyId": "ecd19d3c-7635-402c-a185-eb11cb6c6946",
+                      "virtualCurrencyType": "Minecoin"
+                    },
+                    "pieceType": "persona_capes",
+                    "rarity": "common",
+                    "ownership": "Purchased",
+                    "packType": "Persona",
+                    "packIdentity": [
+                      {
+                        "type": "persona_piece",
+                        "uuid": "4f73d3b3-cf87-4e95-b6ec-cc6b9187d7ed",
+                        "version": "1.0.0"
+                      }
+                    ],
+                    "startDate": "2026-12-28T05:23:10Z",
+                    "linksToInfo": {
+                      "linksTo": "PersonaCreatorPage_master_player_account!OptiFine",
+                      "linkType": "external",
+                      "displayType": "store_layout.character_creator_screen",
+                      "screenTitle": {
+                        "value": "OptiFine",
+                        "replacements": []
+                      },
+                      "navigateInPlace": false
+                    },
+                    "namedLinksToInfoMap": {
+                      "dr.persona_creator_page": {
+                        "linksTo": "PersonaCreatorPage_master_player_account!OptiFine",
+                        "linkType": "external",
+                        "displayType": "store_layout.character_creator_screen",
+                        "screenTitle": {
+                          "value": "OptiFine",
+                          "replacements": []
+                        },
+                        "navigateInPlace": false
+                      }
+                    }
+                  },
+                  {
                     "id": "8d59e86b-138c-4308-8ccc-7f1f26695b03",
                     "contentType": "PersonaDurable",
                     "title": "Paper Cape",

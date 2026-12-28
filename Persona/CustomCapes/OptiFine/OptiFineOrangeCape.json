@@ -1,0 +1,30 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "Item": {
+      "Id": "9c1deac7-2718-4521-8e3b-3f55206ef85a",
+      "Contents": [
+        {
+          "Id": "08293fd7-ce0b-4610-8719-446b23727c01",
+          "Url": "https://capes.bedrock-cosmos.app/zips/CustomCapes/OptiFine/OptiFineOrangeCape.zip",
+          "MaxClientVersion": "65535.65535.65535",
+          "MinClientVersion": "1.16.0",
+          "Type": "personabinary"
+        }
+      ],
+      "DisplayProperties": {
+        "creatorName": "OptiFine",
+        "originalCreatorId": "9926cc22-2eb0-4bd4-a39d-76c8082a1c58",
+        "purchasable": true,
+        "packIdentity": [
+          {
+            "type": "persona_piece",
+            "uuid": "2e12a2a5-9564-400a-9a6e-3f2a371326f3",
+            "version": "1.0.0"
+          }
+        ]
+      }
+    }
+  }
+}

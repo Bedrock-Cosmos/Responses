@@ -492,6 +492,102 @@
     "response": "Persona\\CustomCapes\\OptiFine10thAnniversary_cape.json"
   },
   {
+    "uuid": "4ddcaa1e-95e6-40cc-9aeb-317dd577ae61",
+    "response": "Persona\\CustomCapes\\OptiFine\\OptiFineBlackCape.json"
+  },
+  {
+    "uuid": "b629efec-8543-4e6d-be51-b6dee15010cb",
+    "response": "Persona\\CustomCapes\\OptiFine\\OptiFineBlack10thAnniversaryCape.json"
+  },
+  {
+    "uuid": "6e9ad2b8-8404-419d-9a88-efea72cd0d4a",
+    "response": "Persona\\CustomCapes\\OptiFine\\OptiFineBlueCape.json"
+  },
+  {
+    "uuid": "8e242a52-ad66-4c26-8eb3-9de6c6b501de",
+    "response": "Persona\\CustomCapes\\OptiFine\\OptiFineBlue10thAnniversaryCape.json"
+  },
+  {
+    "uuid": "03bfef4e-7bca-456d-91a9-b34362089400",
+    "response": "Persona\\CustomCapes\\OptiFine\\OptiFineBrownCape.json"
+  },
+  {
+    "uuid": "bc61f076-80b2-44af-9d4a-25c1866b0af3",
+    "response": "Persona\\CustomCapes\\OptiFine\\OptiFineBrown10thAnniversaryCape.json"
+  },
+  {
+    "uuid": "3d957201-98c4-4bc7-afa0-090cea3ab990",
+    "response": "Persona\\CustomCapes\\OptiFine\\OptiFineGrayCape.json"
+  },
+  {
+    "uuid": "fc8078cd-15d0-4c75-8f69-d3e4b43fee0b",
+    "response": "Persona\\CustomCapes\\OptiFine\\OptiFineGray10thAnniversaryCape.json"
+  },
+  {
+    "uuid": "68fbdc9a-e0d1-43d7-a42b-641188231083",
+    "response": "Persona\\CustomCapes\\OptiFine\\OptiFineGreenCape.json"
+  },
+  {
+    "uuid": "60240169-bb46-468f-8619-e0dd19adaace",
+    "response": "Persona\\CustomCapes\\OptiFine\\OptiFineGreen10thAnniversaryCape.json"
+  },
+  {
+    "uuid": "9c1deac7-2718-4521-8e3b-3f55206ef85a",
+    "response": "Persona\\CustomCapes\\OptiFine\\OptiFineOrangeCape.json"
+  },
+  {
+    "uuid": "76e84f11-e946-40c8-9c16-c545ee99473c",
+    "response": "Persona\\CustomCapes\\OptiFine\\OptiFineOrange10thAnniversaryCape.json"
+  },
+  {
+    "uuid": "63e21db9-4165-418c-88b5-992b6435290c",
+    "response": "Persona\\CustomCapes\\OptiFine\\OptiFinePinkCape.json"
+  },
+  {
+    "uuid": "86d1e1b4-bca1-4168-939c-62a3557ee8ca",
+    "response": "Persona\\CustomCapes\\OptiFine\\OptiFinePink10thAnniversaryCape.json"
+  },
+  {
+    "uuid": "f2ea1890-a3b4-49bb-b18d-46aa2d206915",
+    "response": "Persona\\CustomCapes\\OptiFine\\OptiFineRedCape.json"
+  },
+  {
+    "uuid": "05159c63-c25b-40ce-a5e4-0f1901e6f7ef",
+    "response": "Persona\\CustomCapes\\OptiFine\\OptiFineRed10thAnniversaryCape.json"
+  },
+  {
+    "uuid": "f24491f4-2a6d-4b62-8e8f-280a81da5acd",
+    "response": "Persona\\CustomCapes\\OptiFine\\OptiFineTealCape.json"
+  },
+  {
+    "uuid": "26883556-12b9-40b6-bea7-44e3f50944fb",
+    "response": "Persona\\CustomCapes\\OptiFine\\OptiFineTeal10thAnniversaryCape.json"
+  },
+  {
+    "uuid": "e0374d32-9129-4f5d-84b4-5c3764722d02",
+    "response": "Persona\\CustomCapes\\OptiFine\\OptiFineVioletCape.json"
+  },
+  {
+    "uuid": "59dcd575-48d4-4764-8a5a-1ee21fd0955a",
+    "response": "Persona\\CustomCapes\\OptiFine\\OptiFineViolet10thAnniversaryCape.json"
+  },
+  {
+    "uuid": "6c3259ca-2b30-47f6-ba1a-9edae858cd17",
+    "response": "Persona\\CustomCapes\\OptiFine\\OptiFineWhiteCape.json"
+  },
+  {
+    "uuid": "d2fa9a39-1580-4cbe-8a08-4c5237992e3d",
+    "response": "Persona\\CustomCapes\\OptiFine\\OptiFineWhite10thAnniversaryCape.json"
+  },
+  {
+    "uuid": "5205391b-a6cf-4fec-8e48-eaa1bffb1d49",
+    "response": "Persona\\CustomCapes\\OptiFine\\OptiFineYellowCape.json"
+  },
+  {
+    "uuid": "e3ab616f-6673-492d-86d5-8a89ece89d02",
+    "response": "Persona\\CustomCapes\\OptiFine\\OptiFineYellow10thAnniversaryCape.json"
+  },
+  {
     "uuid": "b01a36e6-6426-4585-8eba-6024bea40820",
     "response": "Persona\\CustomCapes\\Omniarchive_cape.json"
   },

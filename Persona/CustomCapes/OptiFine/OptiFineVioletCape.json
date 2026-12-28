@@ -1,0 +1,30 @@
+{
+  "code": 200,
+  "status": "OK",
+  "data": {
+    "Item": {
+      "Id": "e0374d32-9129-4f5d-84b4-5c3764722d02",
+      "Contents": [
+        {
+          "Id": "ef725ce7-ca06-4181-81d3-df6c34b56562",
+          "Url": "https://capes.bedrock-cosmos.app/zips/CustomCapes/OptiFine/OptiFineVioletCape.zip",
+          "MaxClientVersion": "65535.65535.65535",
+          "MinClientVersion": "1.16.0",
+          "Type": "personabinary"
+        }
+      ],
+      "DisplayProperties": {
+        "creatorName": "OptiFine",
+        "originalCreatorId": "9926cc22-2eb0-4bd4-a39d-76c8082a1c58",
+        "purchasable": true,
+        "packIdentity": [
+          {
+            "type": "persona_piece",
+            "uuid": "417d489b-c030-4483-998f-84e6931bccbe",
+            "version": "1.0.0"
+          }
+        ]
+      }
+    }
+  }
+}
