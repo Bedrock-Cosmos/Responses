@@ -1,14 +1,26 @@
 {
-  "id": "fc62b507-25f3-4bac-8678-834b0b1298ac",
-  "instanceId": "fc62b507-25f3-4bac-8678-834b0b1298ac",
+  "id": "7495ba5d-53c2-4670-ae1c-04a6089d74cc",
+  "instanceId": "7495ba5d-53c2-4670-ae1c-04a6089d74cc",
   "surface": "InboxMessage",
-  "template": "HeroImageCTA",
-  "header": "New Minecraft Dungeons II capes are coming!",
-  "body": "The Nacreous and Snow Golem Capes have been revealed for Minecraft Dungeons II! These capes are expected to release on December 1st, 2026 in the upcoming The Humblers Awaken DLC.\n\nBoth of these capes are now available to use in Bedrock Cosmos as well!",
+  "template": "GameDrop",
+  "header": "Welcome to The Editor Update!",
+  "body": "Bedrock Cosmos v1.2.0 is here! Several new features, capes, and skin packs have arrived with this update. More information can be viewed below!",
   "images": {
     "Primary": {
-      "id": "3616aff2-47bf-49f8-8f91-700a4c5f2625",
-      "url": "http://bedrock-cosmos.app/thumbnails/News/News_2026-11-15.png"
+      "id": "2301cb4b-ab2e-4ceb-9e3c-605eb6c7ac3f",
+      "url": "https://bedrock-cosmos.app/thumbnails/News/News_2027-01-01.png"
+    },
+    "UpdateOne": {
+      "id": "79995115-3391-4fa6-8db1-e36e10b5f965",
+      "url": "https://bedrock-cosmos.app/thumbnails/News/News_Subimage1_2027-01-01.png"
+    },
+    "UpdateTwo": {
+      "id": "24083045-b23c-499a-bba3-8255e50a4e93",
+      "url": "https://bedrock-cosmos.app/thumbnails/News/News_Subimage2_2027-01-01.png"
+    },
+    "UpdateThree": {
+      "id": "71427cff-9128-437a-9f53-0f4e63c61f7e",
+      "url": "https://bedrock-cosmos.app/thumbnails/News/News_Subimage3_2027-01-01.png"
     }
   },
   "buttons": {
@@ -18,15 +30,22 @@
       "link": "",
       "description": "",
       "saleBanner": ""
+    },
+    "FooterCTA": {
+      "text": "Changelog",
+      "action": "External",
+      "link": "https://bedrock-cosmos.app/changelogs/",
+      "description": "",
+      "saleBanner": ""
     }
   },
-  "reportId": "MjZmYWViN2MtYTQ0Yi00NDg1LTgzZmUtOThmNGZhY2M5OTcx",
+  "reportId": "MjdiYmY3OWMtMDkxOS00NWQ0LTk3MDMtMmE3M2UwYzg2ZGY4",
   "isControl": false,
   "sender": "Bedrock Cosmos",
   "status": "Unread",
   "persistToInboxOnImpression": false,
   "inboxCategory": "BedrockCosmosNews",
-  "dateReceived": "2026-11-16T01:52:55.134Z",
+  "dateReceived": "2027-01-01T02:02:21.689Z",
   "itemList": [],
   "style": "Default",
   "messageTitles": [
@@ -35,8 +54,17 @@
   "associatedProducts": [],
   "messageItemList": [],
   "messageText": {
-    "header": "New Minecraft Dungeons II capes are coming!",
-    "body": "The Nacreous and Snow Golem Capes have been revealed for Minecraft Dungeons II! These capes are expected to release on December 1st, 2026 in the upcoming The Humblers Awaken DLC.\n\nBoth of these capes are now available to use in Bedrock Cosmos as well!"
+    "header": "Welcome to The Editor Update!",
+    "body": "Bedrock Cosmos v1.2.0 is here! Several new features, capes, and skin packs have arrived with this update. More information can be viewed below!",
+    "subTitle": "",
+    "updateOneTitle": "Editor & Christmas Theme",
+    "updateTwoTitle": "New Skin Packs",
+    "updateThreeTitle": "New Capes",
+    "updateOneBody": "A brand new menu editor has been added to our Windows launcher. This editor allows you to change which of Bedrock Cosmos's capes and skin packs show in your game! We have also added a limited-time Christmas theme to the launcher to celebrate the holidays!",
+    "updateTwoBody": "Several new skin packs by Bedrock Cosmos creators are now available in this update. A few skin packs from previous updates have also been updated to include even more skins!",
+    "updateThreeBody": "This update brings many more capes to Bedrock Cosmos too, including the Snowball Showdown capes, colored OptiFine capes, more custom capes (by ItzHor1zons), and our exclusive Christmas 2026 Cape!",
+    "footerHeader": "",
+    "footerBody": "For additional information about this update, feel free to check out our changelog! We hope that you enjoy this update and have a great start to 2027. Custom capes and skin packs are up next on our list of major updates!"
   },
   "versionConstraint": "",
   "launcherVersionConstraint": "",
